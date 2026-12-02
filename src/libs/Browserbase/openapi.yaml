@@ -4585,6 +4585,7 @@ paths:
                       - functions.invocations.running
                       - functions.invocations.completed
                       - functions.invocations.failed
+                      - sessions.navigations.blocked
                   minItems: 1
                   uniqueItems: true
               additionalProperties: false
@@ -4815,6 +4816,7 @@ paths:
                       - functions.invocations.running
                       - functions.invocations.completed
                       - functions.invocations.failed
+                      - sessions.navigations.blocked
                   minItems: 1
                   uniqueItems: true
               additionalProperties: false
@@ -6021,6 +6023,7 @@ components:
               - functions.invocations.running
               - functions.invocations.completed
               - functions.invocations.failed
+              - sessions.navigations.blocked
           minItems: 1
           uniqueItems: true
         createdAt:

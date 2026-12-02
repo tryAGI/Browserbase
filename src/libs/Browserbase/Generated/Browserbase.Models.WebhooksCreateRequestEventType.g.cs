@@ -36,6 +36,10 @@ namespace Browserbase
         ///
         /// </summary>
         FunctionsInvocationsRunning,
+        /// <summary>
+        ///
+        /// </summary>
+        SessionsNavigationsBlocked,
     }
 
     /// <summary>
@@ -57,6 +61,7 @@ namespace Browserbase
                 WebhooksCreateRequestEventType.FunctionsInvocationsFailed => "functions.invocations.failed",
                 WebhooksCreateRequestEventType.FunctionsInvocationsPending => "functions.invocations.pending",
                 WebhooksCreateRequestEventType.FunctionsInvocationsRunning => "functions.invocations.running",
+                WebhooksCreateRequestEventType.SessionsNavigationsBlocked => "sessions.navigations.blocked",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -74,6 +79,7 @@ namespace Browserbase
                 "functions.invocations.failed" => WebhooksCreateRequestEventType.FunctionsInvocationsFailed,
                 "functions.invocations.pending" => WebhooksCreateRequestEventType.FunctionsInvocationsPending,
                 "functions.invocations.running" => WebhooksCreateRequestEventType.FunctionsInvocationsRunning,
+                "sessions.navigations.blocked" => WebhooksCreateRequestEventType.SessionsNavigationsBlocked,
                 _ => null,
             };
         }
