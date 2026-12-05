@@ -6011,7 +6011,7 @@ components:
           maxLength: 2048
           pattern: ^https://[^/?#]+
         eventTypes:
-          description: Event types this webhook subscribes to. Unknown types are rejected.
+          description: Event types this webhook subscribes to.
           type: array
           items:
             type: string
@@ -6024,7 +6024,6 @@ components:
               - functions.invocations.completed
               - functions.invocations.failed
               - sessions.navigations.blocked
-          minItems: 1
           uniqueItems: true
         createdAt:
           type: string
