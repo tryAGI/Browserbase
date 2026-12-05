@@ -30,7 +30,7 @@ namespace Browserbase
         public required string Endpoint { get; set; }
 
         /// <summary>
-        /// Event types this webhook subscribes to. Unknown types are rejected.
+        /// Event types this webhook subscribes to.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("eventTypes")]
         [global::System.Text.Json.Serialization.JsonRequired]
@@ -69,7 +69,7 @@ namespace Browserbase
         /// HTTPS URL that event deliveries are POSTed to. Must be publicly reachable.
         /// </param>
         /// <param name="eventTypes">
-        /// Event types this webhook subscribes to. Unknown types are rejected.
+        /// Event types this webhook subscribes to.
         /// </param>
         /// <param name="createdAt"></param>
         /// <param name="updatedAt"></param>
