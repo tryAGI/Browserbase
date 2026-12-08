@@ -1025,6 +1025,36 @@ paths:
       responses:
         "204":
           description: There is no content to send for this request, but the headers may be useful.
+  /v1/contexts/{id}/cookies:
+    get:
+      operationId: Contexts_listCookies
+      summary: List a Context's cookies
+      description: Lists a Context's saved cookies, without their values. Returns 404 when the Context has no saved cookies yet.
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: The request has succeeded.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  cookies:
+                    type: array
+                    items:
+                      $ref: "#/components/schemas/ContextCookie"
+                  savedAt:
+                    description: When the Context's cookies were last saved.
+                    type: string
+                    format: date-time
+                required:
+                  - cookies
+                  - savedAt
   /v1/downloads:
     get:
       operationId: Downloads_list
@@ -5186,6 +5216,41 @@ components:
         - createdAt
         - updatedAt
         - projectId
+    ContextCookie:
+      description: A cookie saved in a Context. Cookie values are not returned.
+      type: object
+      properties:
+        name:
+          type: string
+        domain:
+          description: The cookie's domain. A leading dot means the cookie is sent to subdomains too.
+          type: string
+        path:
+          type: string
+        expires:
+          description: When the cookie expires, in Unix seconds. -1 for session cookies.
+          type: number
+        httpOnly:
+          type: boolean
+        secure:
+          type: boolean
+        sameSite:
+          type: string
+          enum:
+            - Strict
+            - Lax
+            - None
+        partitionKey:
+          description: For partitioned (CHIPS) cookies, the top-level site the cookie was set under.
+          type: string
+      required:
+        - name
+        - domain
+        - path
+        - expires
+        - httpOnly
+        - secure
+        - sameSite
     Download:
       type: object
       properties:
