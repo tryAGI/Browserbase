@@ -19,6 +19,10 @@ namespace Browserbase
 
             typeof(global::Browserbase.JsonConverters.BrowserbaseProxyConfigTypeNullableJsonConverter),
 
+            typeof(global::Browserbase.JsonConverters.ContextCookieSameSiteJsonConverter),
+
+            typeof(global::Browserbase.JsonConverters.ContextCookieSameSiteNullableJsonConverter),
+
             typeof(global::Browserbase.JsonConverters.ExternalProxyConfigTypeJsonConverter),
 
             typeof(global::Browserbase.JsonConverters.ExternalProxyConfigTypeNullableJsonConverter),
@@ -300,8 +304,11 @@ namespace Browserbase
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.BrowserbaseProxyConfigGeolocation))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.Certificate))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.Context))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.Download))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.ContextCookie))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(double))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(bool))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.ContextCookieSameSite), TypeInfoPropertyName = "ContextCookieSameSite2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.Download))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.Extension))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.ExternalProxyConfig))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.ExternalProxyConfigType), TypeInfoPropertyName = "ExternalProxyConfigType2")]
@@ -320,7 +327,6 @@ namespace Browserbase
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.Invocation))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.InvocationStatus), TypeInfoPropertyName = "InvocationStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.AnyOf<string, double?, bool?, global::System.Collections.Generic.IList<object>, object>), TypeInfoPropertyName = "AnyOfStringDoubleBooleanIListObjectObject2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(bool))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<object>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.InvocationLog))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.Label))]
@@ -474,6 +480,8 @@ namespace Browserbase
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Browserbase.Certificate>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.ContextsCreateResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(byte))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.ContextsListCookiesResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Browserbase.ContextCookie>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.DownloadsListResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Browserbase.Download>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.FetchCreateResponse))]
@@ -587,6 +595,7 @@ namespace Browserbase
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.OneOf<string, global::System.Collections.Generic.List<global::Browserbase.AgentRunsMessagesResponseDataItemMessageContentVariant2Item>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Browserbase.AgentRunsMessagesResponseDataItemMessageContentVariant2Item>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Browserbase.Certificate>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Browserbase.ContextCookie>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Browserbase.Download>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Browserbase.Function>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Browserbase.FunctionBuild>))]

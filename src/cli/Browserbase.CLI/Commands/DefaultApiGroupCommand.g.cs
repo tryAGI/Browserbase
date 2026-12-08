@@ -29,6 +29,7 @@ internal static partial class DefaultApiGroupCommand
                          command.Subcommands.Add(ContextsCreateCommandApiCommand.Create());
                          command.Subcommands.Add(ContextsDeleteCommandApiCommand.Create());
                          command.Subcommands.Add(ContextsGetCommandApiCommand.Create());
+                         command.Subcommands.Add(ContextsListCookiesCommandApiCommand.Create());
                          command.Subcommands.Add(DownloadsDeleteCommandApiCommand.Create());
                          command.Subcommands.Add(DownloadsGetCommandApiCommand.Create());
                          command.Subcommands.Add(DownloadsGetAsBytesCommandApiCommand.Create());
