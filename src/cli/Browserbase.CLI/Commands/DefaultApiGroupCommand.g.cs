@@ -44,12 +44,14 @@ internal static partial class DefaultApiGroupCommand
                          command.Subcommands.Add(FunctionVersionsGetCommandApiCommand.Create());
                          command.Subcommands.Add(FunctionVersionsListInvocationsCommandApiCommand.Create());
                          command.Subcommands.Add(FunctionsAttachSecretCommandApiCommand.Create());
+                         command.Subcommands.Add(FunctionsDeleteCommandApiCommand.Create());
                          command.Subcommands.Add(FunctionsDetachSecretCommandApiCommand.Create());
                          command.Subcommands.Add(FunctionsGetCommandApiCommand.Create());
                          command.Subcommands.Add(FunctionsInvokeCommandApiCommand.Create());
                          command.Subcommands.Add(FunctionsListCommandApiCommand.Create());
                          command.Subcommands.Add(FunctionsListSecretsCommandApiCommand.Create());
                          command.Subcommands.Add(FunctionsListVersionsCommandApiCommand.Create());
+                         command.Subcommands.Add(FunctionsRecoverCommandApiCommand.Create());
                          command.Subcommands.Add(InvocationsGetCommandApiCommand.Create());
                          command.Subcommands.Add(InvocationsGetLogsCommandApiCommand.Create());
                          command.Subcommands.Add(LabelsCreateCommandApiCommand.Create());
@@ -83,6 +85,7 @@ internal static partial class DefaultApiGroupCommand
                          command.Subcommands.Add(SessionsSetLabelsCommandApiCommand.Create());
                          command.Subcommands.Add(SessionsUpdateCommandApiCommand.Create());
                          command.Subcommands.Add(SessionsUploadFileCommandApiCommand.Create());
+                         command.Subcommands.Add(StaticProxiesListCommandApiCommand.Create());
                          command.Subcommands.Add(WebhooksCreateCommandApiCommand.Create());
                          command.Subcommands.Add(WebhooksDeleteCommandApiCommand.Create());
                          command.Subcommands.Add(WebhooksGetCommandApiCommand.Create());
