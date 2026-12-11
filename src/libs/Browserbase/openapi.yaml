@@ -1744,6 +1744,60 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/Function"
+    delete:
+      operationId: Functions_delete
+      summary: Delete a Function
+      description: Immediately soft-delete a Function and retire its active deployments. You can recover the Function for 7 days.
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        "204":
+          description: The Function has been soft-deleted.
+        "400":
+          description: Invalid Function ID. The ID must be a UUID.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  statusCode:
+                    description: HTTP status code
+                    type: integer
+                  error:
+                    description: HTTP error name
+                    type: string
+                  message:
+                    description: Human-readable error message
+                    type: string
+                required:
+                  - statusCode
+                  - error
+                  - message
+        "404":
+          description: No active Function with this ID exists in the project.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  statusCode:
+                    description: HTTP status code
+                    type: integer
+                  error:
+                    description: HTTP error name
+                    type: string
+                  message:
+                    description: Human-readable error message
+                    type: string
+                required:
+                  - statusCode
+                  - error
+                  - message
   /v1/functions/{id}/invoke:
     post:
       operationId: Functions_invoke
@@ -1913,6 +1967,85 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/Invocation"
+  /v1/functions/{id}/recover:
+    post:
+      operationId: Functions_recover
+      summary: Recover a Function
+      description: Recover a soft-deleted Function during its 7-day recovery window and reactivate deployments retired by its deletion.
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        "200":
+          description: The recovered Function.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Function"
+        "400":
+          description: Invalid Function ID. The ID must be a UUID.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  statusCode:
+                    description: HTTP status code
+                    type: integer
+                  error:
+                    description: HTTP error name
+                    type: string
+                  message:
+                    description: Human-readable error message
+                    type: string
+                required:
+                  - statusCode
+                  - error
+                  - message
+        "404":
+          description: No recoverable Function with this ID exists in the project.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  statusCode:
+                    description: HTTP status code
+                    type: integer
+                  error:
+                    description: HTTP error name
+                    type: string
+                  message:
+                    description: Human-readable error message
+                    type: string
+                required:
+                  - statusCode
+                  - error
+                  - message
+        "409":
+          description: An active Function with the same name already exists.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  statusCode:
+                    description: HTTP status code
+                    type: integer
+                  error:
+                    description: HTTP error name
+                    type: string
+                  message:
+                    description: Human-readable error message
+                    type: string
+                required:
+                  - statusCode
+                  - error
+                  - message
   /v1/functions/{id}/secrets:
     get:
       operationId: Functions_listSecrets
@@ -4584,6 +4717,73 @@ paths:
                     type: string
                 required:
                   - message
+  /v1/static-proxies:
+    get:
+      operationId: StaticProxies_list
+      summary: List static proxies
+      description: List the static proxies assigned to your organization, newest first.
+      parameters:
+        - name: limit
+          in: query
+          description: Maximum number of results to return.
+          required: false
+          schema:
+            type: integer
+            default: 100
+            maximum: 1000
+            minimum: 1
+        - name: cursor
+          in: query
+          description: Pagination cursor. Pass the nextCursor from the previous response to fetch the next page. Omit to start from the first page.
+          required: false
+          schema:
+            type: string
+            maxLength: 4096
+            minLength: 1
+      responses:
+        "200":
+          description: A page of assigned static proxies.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data:
+                    description: Your static proxies.
+                    type: array
+                    items:
+                      $ref: "#/components/schemas/StaticProxy"
+                  limit:
+                    type: integer
+                  nextCursor:
+                    description: Pass as cursor for the next page; null on the last page.
+                    anyOf:
+                      - type: string
+                    nullable: true
+                required:
+                  - data
+                  - limit
+                  - nextCursor
+        "400":
+          description: Invalid query parameters or cursor.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  statusCode:
+                    description: HTTP status code.
+                    type: integer
+                  error:
+                    description: HTTP error name.
+                    type: string
+                  message:
+                    description: Human-readable error message.
+                    type: string
+                required:
+                  - statusCode
+                  - error
+                  - message
   /v1/webhooks:
     post:
       operationId: Webhooks_create
@@ -5420,6 +5620,7 @@ components:
                 - MANIFEST_TOO_LARGE
                 - INVALID_SESSION_CREATE_PARAMS
                 - TIMED_OUT
+                - FUNCTION_NAME_RESERVED
             message:
               type: string
               minLength: 1
@@ -6059,6 +6260,19 @@ components:
         - method
         - pageId
         - sessionId
+    StaticProxy:
+      description: A static proxy assigned to you.
+      type: object
+      properties:
+        id:
+          description: Use as proxyId when creating a session.
+          type: string
+          format: uuid
+        ip:
+          description: The IP address websites see for this proxy.
+          type: string
+      required:
+        - id
     Webhook:
       description: A delivery endpoint for a project. Browserbase POSTs a signed event to it whenever one of its subscribed event types occurs. The signing secret is returned only when it is created or rotated.
       type: object

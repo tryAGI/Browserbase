@@ -11,6 +11,10 @@ namespace Browserbase
         /// <summary>
         ///
         /// </summary>
+        FunctionNameReserved,
+        /// <summary>
+        ///
+        /// </summary>
         InvalidSessionCreateParams,
         /// <summary>
         ///
@@ -42,6 +46,7 @@ namespace Browserbase
         {
             return value switch
             {
+                FunctionBuildCauseCode.FunctionNameReserved => "FUNCTION_NAME_RESERVED",
                 FunctionBuildCauseCode.InvalidSessionCreateParams => "INVALID_SESSION_CREATE_PARAMS",
                 FunctionBuildCauseCode.ManifestTooLarge => "MANIFEST_TOO_LARGE",
                 FunctionBuildCauseCode.NoManifestsFound => "NO_MANIFESTS_FOUND",
@@ -57,6 +62,7 @@ namespace Browserbase
         {
             return value switch
             {
+                "FUNCTION_NAME_RESERVED" => FunctionBuildCauseCode.FunctionNameReserved,
                 "INVALID_SESSION_CREATE_PARAMS" => FunctionBuildCauseCode.InvalidSessionCreateParams,
                 "MANIFEST_TOO_LARGE" => FunctionBuildCauseCode.ManifestTooLarge,
                 "NO_MANIFESTS_FOUND" => FunctionBuildCauseCode.NoManifestsFound,
