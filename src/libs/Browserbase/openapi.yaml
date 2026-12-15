@@ -1188,6 +1188,344 @@ paths:
       responses:
         "204":
           description: There is no content to send for this request.
+  /v1/emails/domains:
+    post:
+      operationId: Inboxes_createDomain
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                domain:
+                  description: The domain to connect, such as `agents.example.com`. A domain or subdomain you own works; a public suffix on its own, such as `com` or `co.uk`, does not.
+                  type: string
+                  maxLength: 254
+                  minLength: 1
+              additionalProperties: false
+              required:
+                - domain
+      responses:
+        "201":
+          description: A domain on which the project receives email. Inboxes can use it once it is verified.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/EmailDomain"
+      tags:
+        - Emails (private beta)
+    get:
+      operationId: Inboxes_listDomains
+      parameters:
+        - name: limit
+          in: query
+          description: Maximum number of results to return.
+          required: false
+          schema:
+            type: integer
+            default: 20
+            maximum: 100
+            minimum: 1
+        - name: cursor
+          in: query
+          description: Cursor from a previous response's `nextCursor`. Omit for the first page.
+          required: false
+          schema:
+            type: string
+            maxLength: 4096
+            minLength: 1
+      responses:
+        "200":
+          description: Default Response
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data:
+                    description: The page of domains, newest first.
+                    type: array
+                    items:
+                      $ref: "#/components/schemas/ListedEmailDomain"
+                  limit:
+                    type: integer
+                  nextCursor:
+                    description: Cursor for the next page. null when there are no more.
+                    anyOf:
+                      - type: string
+                    nullable: true
+                required:
+                  - data
+                  - limit
+                  - nextCursor
+      tags:
+        - Emails (private beta)
+  /v1/emails/domains/{id}:
+    get:
+      operationId: Inboxes_getDomain
+      parameters:
+        - name: id
+          in: path
+          description: Unique identifier for the domain.
+          required: true
+          schema:
+            type: string
+            pattern: ^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$
+      responses:
+        "200":
+          description: A domain on which the project receives email. Inboxes can use it once it is verified.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/EmailDomain"
+      tags:
+        - Emails (private beta)
+    delete:
+      operationId: Inboxes_deleteDomain
+      parameters:
+        - name: id
+          in: path
+          description: Unique identifier for the domain.
+          required: true
+          schema:
+            type: string
+            pattern: ^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$
+      responses:
+        "204":
+          description: The domain has been disconnected and its inboxes deleted.
+      tags:
+        - Emails (private beta)
+  /v1/emails/domains/{id}/verify:
+    post:
+      operationId: Inboxes_verifyDomain
+      parameters:
+        - name: id
+          in: path
+          description: Unique identifier for the domain.
+          required: true
+          schema:
+            type: string
+            pattern: ^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$
+      responses:
+        "200":
+          description: A domain on which the project receives email. Inboxes can use it once it is verified.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/EmailDomain"
+      tags:
+        - Emails (private beta)
+  /v1/emails/inboxes:
+    post:
+      operationId: Inboxes_create
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                address:
+                  description: Email address for the inbox. It must be on one of the project's verified domains. Stored lowercase.
+                  type: string
+                  format: email
+                  maxLength: 254
+                name:
+                  description: Display name for the inbox.
+                  type: string
+                  maxLength: 128
+                  minLength: 1
+              additionalProperties: false
+              required:
+                - address
+      responses:
+        "201":
+          description: A receive-only email address on one of the project's verified domains.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Inbox"
+      tags:
+        - Emails (private beta)
+    get:
+      operationId: Inboxes_list
+      parameters:
+        - name: limit
+          in: query
+          description: Maximum number of results to return.
+          required: false
+          schema:
+            type: integer
+            default: 20
+            maximum: 100
+            minimum: 1
+        - name: cursor
+          in: query
+          description: Cursor from a previous response's `nextCursor`. Omit for the first page.
+          required: false
+          schema:
+            type: string
+            maxLength: 4096
+            minLength: 1
+      responses:
+        "200":
+          description: Default Response
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data:
+                    description: The page of inboxes, newest first.
+                    type: array
+                    items:
+                      $ref: "#/components/schemas/Inbox"
+                  limit:
+                    type: integer
+                  nextCursor:
+                    description: Cursor for the next page. null when there are no more.
+                    anyOf:
+                      - type: string
+                    nullable: true
+                required:
+                  - data
+                  - limit
+                  - nextCursor
+      tags:
+        - Emails (private beta)
+  /v1/emails/inboxes/{id}:
+    get:
+      operationId: Inboxes_get
+      parameters:
+        - name: id
+          in: path
+          description: Unique identifier for the inbox.
+          required: true
+          schema:
+            type: string
+            pattern: ^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$
+      responses:
+        "200":
+          description: A receive-only email address on one of the project's verified domains.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Inbox"
+      tags:
+        - Emails (private beta)
+    patch:
+      operationId: Inboxes_update
+      parameters:
+        - name: id
+          in: path
+          description: Unique identifier for the inbox.
+          required: true
+          schema:
+            type: string
+            pattern: ^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                name:
+                  anyOf:
+                    - minLength: 1
+                      maxLength: 128
+                      description: Display name for the inbox.
+                      type: string
+                  nullable: true
+              additionalProperties: false
+              required:
+                - name
+      responses:
+        "200":
+          description: A receive-only email address on one of the project's verified domains.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Inbox"
+      tags:
+        - Emails (private beta)
+    delete:
+      operationId: Inboxes_delete
+      parameters:
+        - name: id
+          in: path
+          description: Unique identifier for the inbox.
+          required: true
+          schema:
+            type: string
+            pattern: ^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$
+      responses:
+        "204":
+          description: The inbox has been deleted.
+      tags:
+        - Emails (private beta)
+  /v1/emails/inboxes/{id}/messages:
+    get:
+      operationId: Inboxes_listMessages
+      parameters:
+        - name: storedAfter
+          in: query
+          description: Return only messages stored strictly after this time, such as the newest `storedAt` you have seen.
+          required: false
+          schema:
+            type: string
+            format: date-time
+        - name: limit
+          in: query
+          description: Maximum number of results to return.
+          required: false
+          schema:
+            type: integer
+            default: 50
+            maximum: 100
+            minimum: 1
+        - name: cursor
+          in: query
+          description: Cursor from a previous response's `nextCursor`. Pass the same storedAfter with it.
+          required: false
+          schema:
+            type: string
+            maxLength: 4096
+            minLength: 1
+        - name: id
+          in: path
+          description: Unique identifier for the inbox.
+          required: true
+          schema:
+            type: string
+            pattern: ^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$
+      responses:
+        "200":
+          description: Default Response
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data:
+                    description: The page of messages, newest stored first. A page can hold fewer than `limit` messages, or none, while `nextCursor` is set, so page until `nextCursor` is null. To poll, save the newest storedAt from the first page and pass it as storedAfter once paging is done.
+                    type: array
+                    items:
+                      $ref: "#/components/schemas/InboxMessage"
+                  limit:
+                    type: integer
+                  nextCursor:
+                    description: Cursor for the next page. null when there are no more.
+                    anyOf:
+                      - type: string
+                    nullable: true
+                required:
+                  - data
+                  - limit
+                  - nextCursor
+      tags:
+        - Emails (private beta)
   /v1/extensions:
     post:
       operationId: Extensions_upload
@@ -5484,6 +5822,111 @@ components:
         - size
         - checksum
         - createdAt
+    EmailDomain:
+      description: A domain on which the project receives email. Inboxes can use it once it is verified.
+      type: object
+      properties:
+        id:
+          description: Unique identifier for the domain.
+          type: string
+          pattern: ^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$
+        projectId:
+          description: The project the domain belongs to.
+          type: string
+        domain:
+          description: The domain name, lowercase. Punycode when internationalized.
+          type: string
+        status:
+          anyOf:
+            - type: string
+              enum:
+                - pending
+            - type: string
+              enum:
+                - verified
+            - type: string
+              enum:
+                - failed
+        dnsRecords:
+          description: The records to add. Empty unless status is `pending`.
+          type: array
+          items:
+            description: A DNS record to add at your DNS provider.
+            type: object
+            required:
+              - purpose
+              - type
+              - name
+              - value
+              - priority
+              - status
+            properties:
+              purpose:
+                description: "`dkim` proves that you control the domain. `receiving_mx` sends the domain's email to Browserbase."
+                anyOf:
+                  - type: string
+                    enum:
+                      - dkim
+                  - type: string
+                    enum:
+                      - receiving_mx
+              type:
+                anyOf:
+                  - type: string
+                    enum:
+                      - MX
+                  - type: string
+                    enum:
+                      - TXT
+              name:
+                description: Host name of the record, relative to the registrable domain. For `agents.example.com`, the MX record name is `agents`.
+                type: string
+              value:
+                type: string
+              priority:
+                description: MX preference. null for a TXT record.
+                anyOf:
+                  - type: integer
+                nullable: true
+              status:
+                anyOf:
+                  - type: string
+                    enum:
+                      - pending
+                  - type: string
+                    enum:
+                      - verified
+                  - type: string
+                    enum:
+                      - failed
+        verifiedAt:
+          description: When the domain was verified. null unless `verified`.
+          anyOf:
+            - format: date-time
+              type: string
+          nullable: true
+        expiresAt:
+          description: When the unverified claim on the domain lapses. null unless `pending`. After this time, another project can connect the domain.
+          anyOf:
+            - format: date-time
+              type: string
+          nullable: true
+        createdAt:
+          type: string
+          format: date-time
+        updatedAt:
+          type: string
+          format: date-time
+      required:
+        - id
+        - projectId
+        - domain
+        - status
+        - dnsRecords
+        - verifiedAt
+        - expiresAt
+        - createdAt
+        - updatedAt
     Extension:
       type: object
       properties:
@@ -5683,6 +6126,99 @@ components:
         - functionBuildId
         - createdAt
         - updatedAt
+    Inbox:
+      description: A receive-only email address on one of the project's verified domains.
+      type: object
+      properties:
+        id:
+          description: Unique identifier for the inbox.
+          type: string
+          pattern: ^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$
+        projectId:
+          description: The project the inbox belongs to.
+          type: string
+        address:
+          description: The inbox's email address, lowercase.
+          type: string
+        domain:
+          description: The verified domain the address is on.
+          type: string
+        name:
+          anyOf:
+            - minLength: 1
+              maxLength: 128
+              description: Display name for the inbox.
+              type: string
+          nullable: true
+        createdAt:
+          type: string
+          format: date-time
+        updatedAt:
+          type: string
+          format: date-time
+      required:
+        - id
+        - projectId
+        - address
+        - domain
+        - name
+        - createdAt
+        - updatedAt
+    InboxMessage:
+      description: An email the inbox received in the last 24 hours.
+      type: object
+      properties:
+        id:
+          description: The received email's ID. Each delivery to an inbox has its own ID.
+          type: string
+        from:
+          description: The sender as the email gives it, such as "Stripe <noreply@stripe.com>".
+          type: string
+        to:
+          description: The inbox address this delivery went to. Always exactly one item.
+          type: array
+          items:
+            type: string
+          maxItems: 1
+          minItems: 1
+        subject:
+          type: string
+        code:
+          description: The verification code found in the email. null when there is none.
+          anyOf:
+            - type: string
+          nullable: true
+        text:
+          description: The plain-text body. null when there is none or it was omitted.
+          anyOf:
+            - type: string
+          nullable: true
+        html:
+          description: The HTML body. null when there is none or it was omitted.
+          anyOf:
+            - type: string
+          nullable: true
+        bodyOmitted:
+          description: true when the HTML, and maybe the text, was too large to store.
+          type: boolean
+        receivedAt:
+          type: string
+          format: date-time
+        storedAt:
+          description: When the inbox stored the email. To poll, save the newest storedAt from the first page, page until `nextCursor` is null, then pass that storedAt as the next storedAfter.
+          type: string
+          format: date-time
+      required:
+        - id
+        - from
+        - to
+        - subject
+        - code
+        - text
+        - html
+        - bodyOmitted
+        - receivedAt
+        - storedAt
     Invocation:
       type: object
       properties:
@@ -5791,6 +6327,58 @@ components:
         - id
         - projectId
         - name
+        - createdAt
+        - updatedAt
+    ListedEmailDomain:
+      description: A domain in a list. It has no DNS records. Its status shows the last check. To get a current status, read the domain or verify it.
+      type: object
+      properties:
+        id:
+          description: Unique identifier for the domain.
+          type: string
+          pattern: ^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$
+        projectId:
+          description: The project the domain belongs to.
+          type: string
+        domain:
+          description: The domain name, lowercase. Punycode when internationalized.
+          type: string
+        status:
+          anyOf:
+            - type: string
+              enum:
+                - pending
+            - type: string
+              enum:
+                - verified
+            - type: string
+              enum:
+                - failed
+        verifiedAt:
+          description: When the domain was verified. null unless `verified`.
+          anyOf:
+            - format: date-time
+              type: string
+          nullable: true
+        expiresAt:
+          description: When the unverified claim on the domain lapses. null unless `pending`. After this time, another project can connect the domain.
+          anyOf:
+            - format: date-time
+              type: string
+          nullable: true
+        createdAt:
+          type: string
+          format: date-time
+        updatedAt:
+          type: string
+          format: date-time
+      required:
+        - id
+        - projectId
+        - domain
+        - status
+        - verifiedAt
+        - expiresAt
         - createdAt
         - updatedAt
     NavigationPolicy:
