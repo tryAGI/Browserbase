@@ -23,6 +23,46 @@ namespace Browserbase
 
             typeof(global::Browserbase.JsonConverters.ContextCookieSameSiteNullableJsonConverter),
 
+            typeof(global::Browserbase.JsonConverters.EmailDomainStatusVariant1JsonConverter),
+
+            typeof(global::Browserbase.JsonConverters.EmailDomainStatusVariant1NullableJsonConverter),
+
+            typeof(global::Browserbase.JsonConverters.EmailDomainStatusVariant2JsonConverter),
+
+            typeof(global::Browserbase.JsonConverters.EmailDomainStatusVariant2NullableJsonConverter),
+
+            typeof(global::Browserbase.JsonConverters.EmailDomainStatusVariant3JsonConverter),
+
+            typeof(global::Browserbase.JsonConverters.EmailDomainStatusVariant3NullableJsonConverter),
+
+            typeof(global::Browserbase.JsonConverters.EmailDomainDnsRecordPurposeVariant1JsonConverter),
+
+            typeof(global::Browserbase.JsonConverters.EmailDomainDnsRecordPurposeVariant1NullableJsonConverter),
+
+            typeof(global::Browserbase.JsonConverters.EmailDomainDnsRecordPurposeVariant2JsonConverter),
+
+            typeof(global::Browserbase.JsonConverters.EmailDomainDnsRecordPurposeVariant2NullableJsonConverter),
+
+            typeof(global::Browserbase.JsonConverters.EmailDomainDnsRecordTypeVariant1JsonConverter),
+
+            typeof(global::Browserbase.JsonConverters.EmailDomainDnsRecordTypeVariant1NullableJsonConverter),
+
+            typeof(global::Browserbase.JsonConverters.EmailDomainDnsRecordTypeVariant2JsonConverter),
+
+            typeof(global::Browserbase.JsonConverters.EmailDomainDnsRecordTypeVariant2NullableJsonConverter),
+
+            typeof(global::Browserbase.JsonConverters.EmailDomainDnsRecordStatusVariant1JsonConverter),
+
+            typeof(global::Browserbase.JsonConverters.EmailDomainDnsRecordStatusVariant1NullableJsonConverter),
+
+            typeof(global::Browserbase.JsonConverters.EmailDomainDnsRecordStatusVariant2JsonConverter),
+
+            typeof(global::Browserbase.JsonConverters.EmailDomainDnsRecordStatusVariant2NullableJsonConverter),
+
+            typeof(global::Browserbase.JsonConverters.EmailDomainDnsRecordStatusVariant3JsonConverter),
+
+            typeof(global::Browserbase.JsonConverters.EmailDomainDnsRecordStatusVariant3NullableJsonConverter),
+
             typeof(global::Browserbase.JsonConverters.ExternalProxyConfigTypeJsonConverter),
 
             typeof(global::Browserbase.JsonConverters.ExternalProxyConfigTypeNullableJsonConverter),
@@ -38,6 +78,18 @@ namespace Browserbase
             typeof(global::Browserbase.JsonConverters.InvocationStatusJsonConverter),
 
             typeof(global::Browserbase.JsonConverters.InvocationStatusNullableJsonConverter),
+
+            typeof(global::Browserbase.JsonConverters.ListedEmailDomainStatusVariant1JsonConverter),
+
+            typeof(global::Browserbase.JsonConverters.ListedEmailDomainStatusVariant1NullableJsonConverter),
+
+            typeof(global::Browserbase.JsonConverters.ListedEmailDomainStatusVariant2JsonConverter),
+
+            typeof(global::Browserbase.JsonConverters.ListedEmailDomainStatusVariant2NullableJsonConverter),
+
+            typeof(global::Browserbase.JsonConverters.ListedEmailDomainStatusVariant3JsonConverter),
+
+            typeof(global::Browserbase.JsonConverters.ListedEmailDomainStatusVariant3NullableJsonConverter),
 
             typeof(global::Browserbase.JsonConverters.NavigationPolicyDefaultDecisionJsonConverter),
 
@@ -247,9 +299,19 @@ namespace Browserbase
 
             typeof(global::Browserbase.JsonConverters.SearchWebResponseModeNullableJsonConverter),
 
+            typeof(global::Browserbase.JsonConverters.AnyOfJsonConverter<global::Browserbase.EmailDomainStatusVariant1?, global::Browserbase.EmailDomainStatusVariant2?, global::Browserbase.EmailDomainStatusVariant3?>),
+
+            typeof(global::Browserbase.JsonConverters.AnyOfJsonConverter<global::Browserbase.EmailDomainDnsRecordPurposeVariant1?, global::Browserbase.EmailDomainDnsRecordPurposeVariant2?>),
+
+            typeof(global::Browserbase.JsonConverters.AnyOfJsonConverter<global::Browserbase.EmailDomainDnsRecordTypeVariant1?, global::Browserbase.EmailDomainDnsRecordTypeVariant2?>),
+
+            typeof(global::Browserbase.JsonConverters.AnyOfJsonConverter<global::Browserbase.EmailDomainDnsRecordStatusVariant1?, global::Browserbase.EmailDomainDnsRecordStatusVariant2?, global::Browserbase.EmailDomainDnsRecordStatusVariant3?>),
+
             typeof(global::Browserbase.JsonConverters.AllOfJsonConverter<global::Browserbase.Function, global::Browserbase.FunctionBuildBuiltFunction>),
 
             typeof(global::Browserbase.JsonConverters.AnyOfJsonConverter<string, double?, bool?, global::System.Collections.Generic.IList<object>, object>),
+
+            typeof(global::Browserbase.JsonConverters.AnyOfJsonConverter<global::Browserbase.ListedEmailDomainStatusVariant1?, global::Browserbase.ListedEmailDomainStatusVariant2?, global::Browserbase.ListedEmailDomainStatusVariant3?>),
 
             typeof(global::Browserbase.JsonConverters.AnyOfJsonConverter<global::System.Collections.Generic.IList<global::Browserbase.AnyOf<global::Browserbase.BrowserbaseProxyConfig, global::Browserbase.ExternalProxyConfig, global::Browserbase.NoneProxyConfig>>, bool?>),
 
@@ -309,6 +371,24 @@ namespace Browserbase
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(bool))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.ContextCookieSameSite), TypeInfoPropertyName = "ContextCookieSameSite2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.Download))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.EmailDomain))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.AnyOf<global::Browserbase.EmailDomainStatusVariant1?, global::Browserbase.EmailDomainStatusVariant2?, global::Browserbase.EmailDomainStatusVariant3?>), TypeInfoPropertyName = "AnyOfEmailDomainStatusVariant1EmailDomainStatusVariant2EmailDomainStatusVariant32")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.EmailDomainStatusVariant1), TypeInfoPropertyName = "EmailDomainStatusVariant12")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.EmailDomainStatusVariant2), TypeInfoPropertyName = "EmailDomainStatusVariant22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.EmailDomainStatusVariant3), TypeInfoPropertyName = "EmailDomainStatusVariant32")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Browserbase.EmailDomainDnsRecord>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.EmailDomainDnsRecord))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.AnyOf<global::Browserbase.EmailDomainDnsRecordPurposeVariant1?, global::Browserbase.EmailDomainDnsRecordPurposeVariant2?>), TypeInfoPropertyName = "AnyOfEmailDomainDnsRecordPurposeVariant1EmailDomainDnsRecordPurposeVariant22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.EmailDomainDnsRecordPurposeVariant1), TypeInfoPropertyName = "EmailDomainDnsRecordPurposeVariant12")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.EmailDomainDnsRecordPurposeVariant2), TypeInfoPropertyName = "EmailDomainDnsRecordPurposeVariant22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.AnyOf<global::Browserbase.EmailDomainDnsRecordTypeVariant1?, global::Browserbase.EmailDomainDnsRecordTypeVariant2?>), TypeInfoPropertyName = "AnyOfEmailDomainDnsRecordTypeVariant1EmailDomainDnsRecordTypeVariant22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.EmailDomainDnsRecordTypeVariant1), TypeInfoPropertyName = "EmailDomainDnsRecordTypeVariant12")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.EmailDomainDnsRecordTypeVariant2), TypeInfoPropertyName = "EmailDomainDnsRecordTypeVariant22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(int))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.AnyOf<global::Browserbase.EmailDomainDnsRecordStatusVariant1?, global::Browserbase.EmailDomainDnsRecordStatusVariant2?, global::Browserbase.EmailDomainDnsRecordStatusVariant3?>), TypeInfoPropertyName = "AnyOfEmailDomainDnsRecordStatusVariant1EmailDomainDnsRecordStatusVariant2EmailDomainDnsRecordStatusVariant32")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.EmailDomainDnsRecordStatusVariant1), TypeInfoPropertyName = "EmailDomainDnsRecordStatusVariant12")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.EmailDomainDnsRecordStatusVariant2), TypeInfoPropertyName = "EmailDomainDnsRecordStatusVariant22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.EmailDomainDnsRecordStatusVariant3), TypeInfoPropertyName = "EmailDomainDnsRecordStatusVariant32")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.Extension))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.ExternalProxyConfig))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.ExternalProxyConfigType), TypeInfoPropertyName = "ExternalProxyConfigType2")]
@@ -324,12 +404,19 @@ namespace Browserbase
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.FunctionBuildCause))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.FunctionBuildCauseCode), TypeInfoPropertyName = "FunctionBuildCauseCode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.FunctionBuildLog))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.Inbox))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.InboxMessage))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.Invocation))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.InvocationStatus), TypeInfoPropertyName = "InvocationStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.AnyOf<string, double?, bool?, global::System.Collections.Generic.IList<object>, object>), TypeInfoPropertyName = "AnyOfStringDoubleBooleanIListObjectObject2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<object>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.InvocationLog))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.Label))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.ListedEmailDomain))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.AnyOf<global::Browserbase.ListedEmailDomainStatusVariant1?, global::Browserbase.ListedEmailDomainStatusVariant2?, global::Browserbase.ListedEmailDomainStatusVariant3?>), TypeInfoPropertyName = "AnyOfListedEmailDomainStatusVariant1ListedEmailDomainStatusVariant2ListedEmailDomainStatusVariant32")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.ListedEmailDomainStatusVariant1), TypeInfoPropertyName = "ListedEmailDomainStatusVariant12")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.ListedEmailDomainStatusVariant2), TypeInfoPropertyName = "ListedEmailDomainStatusVariant22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.ListedEmailDomainStatusVariant3), TypeInfoPropertyName = "ListedEmailDomainStatusVariant32")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.NavigationPolicy))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.NavigationPolicyDefaultDecision), TypeInfoPropertyName = "NavigationPolicyDefaultDecision2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Browserbase.NavigationPolicyAllowedCategorie>))]
@@ -343,7 +430,6 @@ namespace Browserbase
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.NoneProxyConfig))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.NoneProxyConfigType), TypeInfoPropertyName = "NoneProxyConfigType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.Project))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(int))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.ProjectUsage))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(long))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.RecordingDownload))]
@@ -383,6 +469,9 @@ namespace Browserbase
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.CertificatesUploadRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(byte[]))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.ContextsCreateRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.InboxesCreateDomainRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.InboxesCreateRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.InboxesUpdateRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.ExtensionsUploadRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.FetchCreateRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.AnyOf<global::Browserbase.FetchCreateRequestFormatVariant1?, global::Browserbase.FetchCreateRequestFormatVariant2?, global::Browserbase.FetchCreateRequestFormatVariant3?>), TypeInfoPropertyName = "AnyOfFetchCreateRequestFormatVariant1FetchCreateRequestFormatVariant2FetchCreateRequestFormatVariant32")]
@@ -485,6 +574,12 @@ namespace Browserbase
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Browserbase.ContextCookie>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.DownloadsListResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Browserbase.Download>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.InboxesListDomainsResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Browserbase.ListedEmailDomain>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.InboxesListResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Browserbase.Inbox>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.InboxesListMessagesResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Browserbase.InboxMessage>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.FetchCreateResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, string>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.AnyOf<string, object>), TypeInfoPropertyName = "AnyOfStringObject2")]
@@ -575,6 +670,7 @@ namespace Browserbase
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Browserbase.Webhook>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.WebhooksRotateSecretResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.AnyOf<global::Browserbase.SearchWebRequestModeVariant1?, global::Browserbase.SearchWebRequestModeVariant2?, global::Browserbase.SearchWebRequestModeVariant3?, global::Browserbase.SearchWebRequestModeVariant4?>?), TypeInfoPropertyName = "SearchWebRequestModeVariant4_86504cc185ed1f50")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Browserbase.EmailDomainDnsRecord>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<string>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Browserbase.AllOf<global::Browserbase.Function, global::Browserbase.FunctionBuildBuiltFunction>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Browserbase.AnyOf<string, double?, bool?, global::System.Collections.Generic.List<object>, object>))]
@@ -603,6 +699,9 @@ namespace Browserbase
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Browserbase.Certificate>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Browserbase.ContextCookie>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Browserbase.Download>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Browserbase.ListedEmailDomain>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Browserbase.Inbox>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Browserbase.InboxMessage>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Browserbase.Function>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Browserbase.FunctionBuild>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Browserbase.FunctionBuildLog>))]
