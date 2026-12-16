@@ -75,6 +75,7 @@ internal static partial class DefaultApiGroupCommand
                          command.Subcommands.Add(SecretsUpdateCommandApiCommand.Create());
                          command.Subcommands.Add(SessionsCreateCommandApiCommand.Create());
                          command.Subcommands.Add(SessionsCreateRecordingDownloadsCommandApiCommand.Create());
+                         command.Subcommands.Add(SessionsDeleteArtifactsCommandApiCommand.Create());
                          command.Subcommands.Add(SessionsGetCommandApiCommand.Create());
                          command.Subcommands.Add(SessionsGetDebugCommandApiCommand.Create());
                          command.Subcommands.Add(SessionsGetLogsCommandApiCommand.Create());

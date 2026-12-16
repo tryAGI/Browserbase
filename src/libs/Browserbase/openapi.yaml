@@ -4545,6 +4545,35 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/Session"
+  /v1/sessions/{id}/artifacts:
+    delete:
+      operationId: Sessions_deleteArtifacts
+      summary: Delete session artifacts
+      description: Permanently delete recording artifacts and CDP logs for a finished session. Repeating the request is safe, including after a partial failure.
+      parameters:
+        - name: id
+          in: path
+          description: Session ID.
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        "204":
+          description: The session has no remaining recording artifacts or CDP logs.
+      x-codeSamples:
+        - lang: JavaScript
+          label: Node.js
+          source: |-
+            import Browserbase from "@browserbasehq/sdk";
+            const bb = new Browserbase();
+            await bb.sessions.deleteArtifacts(process.env.SESSION_ID);
+        - lang: Shell
+          label: cURL
+          source: |-
+            curl --include --request DELETE \
+              "https://api.browserbase.com/v1/sessions/$SESSION_ID/artifacts" \
+              --header "X-BB-API-Key: $BROWSERBASE_API_KEY"
   /v1/sessions/{id}/debug:
     get:
       operationId: Sessions_getDebug
