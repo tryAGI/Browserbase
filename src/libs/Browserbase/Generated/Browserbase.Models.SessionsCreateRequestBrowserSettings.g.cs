@@ -23,7 +23,7 @@ namespace Browserbase
         public string? ExtensionId { get; set; }
 
         /// <summary>
-        ///
+        /// The page's size. Without one, a session's page is 2560x1440, or 1280x720 with Verified (384x696 for mobile, 800x1200 for tablet). A Verified session keeps a custom viewport, up to 3840x2160, only if Browserbase turns on custom viewports for your project; otherwise it gets its platform's default. Any session's viewport is at most 16384x16384.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("viewport")]
         public global::Browserbase.SessionsCreateRequestBrowserSettingsViewport? Viewport { get; set; }
@@ -124,7 +124,9 @@ namespace Browserbase
         /// <param name="extensionId">
         /// The uploaded Extension ID. See [Upload Extension](/reference/api/upload-an-extension).
         /// </param>
-        /// <param name="viewport"></param>
+        /// <param name="viewport">
+        /// The page's size. Without one, a session's page is 2560x1440, or 1280x720 with Verified (384x696 for mobile, 800x1200 for tablet). A Verified session keeps a custom viewport, up to 3840x2160, only if Browserbase turns on custom viewports for your project; otherwise it gets its platform's default. Any session's viewport is at most 16384x16384.
+        /// </param>
         /// <param name="blockAds">
         /// Enable or disable ad blocking in the browser. Defaults to `false`.
         /// </param>

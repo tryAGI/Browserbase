@@ -2191,11 +2191,12 @@ paths:
                           type: object
                           properties:
                             width:
-                              description: The width of the browser.
+                              description: The width of the page in CSS pixels.
                               type: integer
                             height:
-                              description: The height of the browser.
+                              description: The height of the page in CSS pixels.
                               type: integer
+                          description: The page's size. Without one, a session's page is 2560x1440, or 1280x720 with Verified (384x696 for mobile, 800x1200 for tablet). A Verified session keeps a custom viewport, up to 3840x2160, only if Browserbase turns on custom viewports for your project; otherwise it gets its platform's default. Any session's viewport is at most 16384x16384.
                         blockAds:
                           description: Enable or disable ad blocking in the browser. Defaults to `false`.
                           type: boolean
@@ -2238,21 +2239,6 @@ paths:
                             - regular
                             - large
                             - xlarge
-                        enableNativeSelectPolyfill:
-                          description: "[NOT IN DOCS] Enable native select polyfill. This gives support a break-glass option to disable the polyfill."
-                          type: boolean
-                        enablePdfViewer:
-                          description: "[NOT IN DOCS] Enable PDF viewer. This gives support a break-glass option to enable the viewer when users want to view PDFs in-browser."
-                          type: boolean
-                        extensions:
-                          description: "[NOT IN DOCS] List of pre-installed extension names and custom extension ids to enable on the browser"
-                          type: array
-                          items:
-                            type: string
-                            enum:
-                              - onepassword
-                              - browser-events
-                          default: []
                         allowedDomains:
                           description: An optional list of allowed domains for the session. If you pass one or more domains, Browserbase restricts top-level (main-frame) page navigations to the listed domains and their subdomains. For example, `example.com` also permits `www.example.com` and `a.b.example.com`, but not `notexample.com`. Matching is domain-based, not full-URL. An empty list (the default) disables the restriction entirely. Browserbase enforces only main-frame navigations; it does not block iframe/subframe loads or other in-page resource requests (images, scripts, XHR, etc.).
                           type: array
@@ -4238,11 +4224,19 @@ paths:
                       type: object
                       properties:
                         width:
-                          description: The width of the browser.
+                          description: The width of the page in CSS pixels.
                           type: integer
+                          maximum: 16384
+                          minimum: 1
                         height:
-                          description: The height of the browser.
+                          description: The height of the page in CSS pixels.
                           type: integer
+                          maximum: 16384
+                          minimum: 1
+                      description: The page's size. Without one, a session's page is 2560x1440, or 1280x720 with Verified (384x696 for mobile, 800x1200 for tablet). A Verified session keeps a custom viewport, up to 3840x2160, only if Browserbase turns on custom viewports for your project; otherwise it gets its platform's default. Any session's viewport is at most 16384x16384.
+                      required:
+                        - width
+                        - height
                     blockAds:
                       description: Enable or disable ad blocking in the browser. Defaults to `false`.
                       type: boolean

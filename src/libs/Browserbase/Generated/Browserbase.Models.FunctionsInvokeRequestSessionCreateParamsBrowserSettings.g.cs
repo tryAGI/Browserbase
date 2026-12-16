@@ -23,7 +23,7 @@ namespace Browserbase
         public string? ExtensionId { get; set; }
 
         /// <summary>
-        ///
+        /// The page's size. Without one, a session's page is 2560x1440, or 1280x720 with Verified (384x696 for mobile, 800x1200 for tablet). A Verified session keeps a custom viewport, up to 3840x2160, only if Browserbase turns on custom viewports for your project; otherwise it gets its platform's default. Any session's viewport is at most 16384x16384.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("viewport")]
         public global::Browserbase.FunctionsInvokeRequestSessionCreateParamsBrowserSettingsViewport? Viewport { get; set; }
@@ -93,25 +93,6 @@ namespace Browserbase
         public global::Browserbase.FunctionsInvokeRequestSessionCreateParamsBrowserSettingsSize? Size { get; set; }
 
         /// <summary>
-        /// [NOT IN DOCS] Enable native select polyfill. This gives support a break-glass option to disable the polyfill.
-        /// </summary>
-        [global::System.Text.Json.Serialization.JsonPropertyName("enableNativeSelectPolyfill")]
-        public bool? EnableNativeSelectPolyfill { get; set; }
-
-        /// <summary>
-        /// [NOT IN DOCS] Enable PDF viewer. This gives support a break-glass option to enable the viewer when users want to view PDFs in-browser.
-        /// </summary>
-        [global::System.Text.Json.Serialization.JsonPropertyName("enablePdfViewer")]
-        public bool? EnablePdfViewer { get; set; }
-
-        /// <summary>
-        /// [NOT IN DOCS] List of pre-installed extension names and custom extension ids to enable on the browser<br/>
-        /// Default Value: []
-        /// </summary>
-        [global::System.Text.Json.Serialization.JsonPropertyName("extensions")]
-        public global::System.Collections.Generic.IList<global::Browserbase.FunctionsInvokeRequestSessionCreateParamsBrowserSettingsExtension>? Extensions { get; set; }
-
-        /// <summary>
         /// An optional list of allowed domains for the session. If you pass one or more domains, Browserbase restricts top-level (main-frame) page navigations to the listed domains and their subdomains. For example, `example.com` also permits `www.example.com` and `a.b.example.com`, but not `notexample.com`. Matching is domain-based, not full-URL. An empty list (the default) disables the restriction entirely. Browserbase enforces only main-frame navigations; it does not block iframe/subframe loads or other in-page resource requests (images, scripts, XHR, etc.).<br/>
         /// Default Value: []
         /// </summary>
@@ -143,7 +124,9 @@ namespace Browserbase
         /// <param name="extensionId">
         /// The uploaded Extension ID. See [Upload Extension](/reference/api/upload-an-extension).
         /// </param>
-        /// <param name="viewport"></param>
+        /// <param name="viewport">
+        /// The page's size. Without one, a session's page is 2560x1440, or 1280x720 with Verified (384x696 for mobile, 800x1200 for tablet). A Verified session keeps a custom viewport, up to 3840x2160, only if Browserbase turns on custom viewports for your project; otherwise it gets its platform's default. Any session's viewport is at most 16384x16384.
+        /// </param>
         /// <param name="blockAds">
         /// Enable or disable ad blocking in the browser. Defaults to `false`.
         /// </param>
@@ -172,16 +155,6 @@ namespace Browserbase
         /// Size of the browser. Larger sizes provide more resources to improve performance for intensive tasks. Defaults to `regular`.<br/>
         /// Default Value: regular
         /// </param>
-        /// <param name="enableNativeSelectPolyfill">
-        /// [NOT IN DOCS] Enable native select polyfill. This gives support a break-glass option to disable the polyfill.
-        /// </param>
-        /// <param name="enablePdfViewer">
-        /// [NOT IN DOCS] Enable PDF viewer. This gives support a break-glass option to enable the viewer when users want to view PDFs in-browser.
-        /// </param>
-        /// <param name="extensions">
-        /// [NOT IN DOCS] List of pre-installed extension names and custom extension ids to enable on the browser<br/>
-        /// Default Value: []
-        /// </param>
         /// <param name="allowedDomains">
         /// An optional list of allowed domains for the session. If you pass one or more domains, Browserbase restricts top-level (main-frame) page navigations to the listed domains and their subdomains. For example, `example.com` also permits `www.example.com` and `a.b.example.com`, but not `notexample.com`. Matching is domain-based, not full-URL. An empty list (the default) disables the restriction entirely. Browserbase enforces only main-frame navigations; it does not block iframe/subframe loads or other in-page resource requests (images, scripts, XHR, etc.).<br/>
         /// Default Value: []
@@ -208,9 +181,6 @@ namespace Browserbase
             string? captchaInputSelector,
             global::Browserbase.FunctionsInvokeRequestSessionCreateParamsBrowserSettingsOs? os,
             global::Browserbase.FunctionsInvokeRequestSessionCreateParamsBrowserSettingsSize? size,
-            bool? enableNativeSelectPolyfill,
-            bool? enablePdfViewer,
-            global::System.Collections.Generic.IList<global::Browserbase.FunctionsInvokeRequestSessionCreateParamsBrowserSettingsExtension>? extensions,
             global::System.Collections.Generic.IList<string>? allowedDomains,
             bool? ignoreCertificateErrors,
             global::System.Guid? riskPolicyId)
@@ -227,9 +197,6 @@ namespace Browserbase
             this.CaptchaInputSelector = captchaInputSelector;
             this.Os = os;
             this.Size = size;
-            this.EnableNativeSelectPolyfill = enableNativeSelectPolyfill;
-            this.EnablePdfViewer = enablePdfViewer;
-            this.Extensions = extensions;
             this.AllowedDomains = allowedDomains;
             this.IgnoreCertificateErrors = ignoreCertificateErrors;
             this.RiskPolicyId = riskPolicyId;
