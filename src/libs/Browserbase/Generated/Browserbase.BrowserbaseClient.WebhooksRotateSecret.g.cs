@@ -367,19 +367,19 @@ namespace Browserbase
                             {
                                 string? __content_429 = null;
                                 global::System.Exception? __exception_429 = null;
-                                string? __value_429 = null;
+                                global::Browserbase.WebhooksRotateSecretResponse2? __value_429 = null;
                                 try
                                 {
                                     if (__effectiveReadResponseAsString)
                                     {
                                         __content_429 = await __response.Content.ReadAsStringAsync(__effectiveCancellationToken).ConfigureAwait(false);
-                                        __value_429 = __content_429 is not { Length: > 0 } ? null : (string?)global::System.Text.Json.JsonSerializer.Deserialize(__content_429, typeof(string), JsonSerializerContext);
+                                        __value_429 = __content_429 is not { Length: > 0 } ? null : global::Browserbase.WebhooksRotateSecretResponse2.FromJson(__content_429, JsonSerializerContext);
                                     }
                                     else
                                     {
                                         __content_429 = await __response.Content.ReadAsStringAsync(__effectiveCancellationToken).ConfigureAwait(false);
 
-                                        __value_429 = __content_429 is not { Length: > 0 } ? null : (string?)global::System.Text.Json.JsonSerializer.Deserialize(__content_429, typeof(string), JsonSerializerContext);
+                                        __value_429 = __content_429 is not { Length: > 0 } ? null : global::Browserbase.WebhooksRotateSecretResponse2.FromJson(__content_429, JsonSerializerContext);
                                     }
                                 }
                                 catch (global::System.Exception __ex)
@@ -388,7 +388,7 @@ namespace Browserbase
                                 }
 
 
-                                throw global::Browserbase.ApiException<string>.Create(
+                                throw global::Browserbase.ApiException<global::Browserbase.WebhooksRotateSecretResponse2>.Create(
                                     statusCode: __response.StatusCode,
                                     message: __content_429 is { Length: > 0 } ? __content_429 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_429,
