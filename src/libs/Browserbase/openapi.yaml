@@ -953,6 +953,46 @@ paths:
       responses:
         "204":
           description: There is no content to send for this request, but the headers may be useful.
+        "400":
+          content:
+            application/json:
+              schema:
+                properties:
+                  statusCode:
+                    description: HTTP status code
+                    type: integer
+                  error:
+                    description: HTTP error name
+                    type: string
+                  message:
+                    description: Human-readable error message
+                    type: string
+                required:
+                  - statusCode
+                  - error
+                  - message
+                type: object
+          description: Invalid Certificate ID.
+        "503":
+          content:
+            application/json:
+              schema:
+                properties:
+                  statusCode:
+                    description: HTTP status code
+                    type: integer
+                  error:
+                    description: HTTP error name
+                    type: string
+                  message:
+                    description: Human-readable error message
+                    type: string
+                required:
+                  - statusCode
+                  - error
+                  - message
+                type: object
+          description: The file could not be deleted. The certificate is kept and may still be usable, so retry the request.
   /v1/contexts:
     post:
       operationId: Contexts_create
@@ -1188,6 +1228,46 @@ paths:
       responses:
         "204":
           description: There is no content to send for this request.
+        "400":
+          content:
+            application/json:
+              schema:
+                properties:
+                  statusCode:
+                    description: HTTP status code
+                    type: integer
+                  error:
+                    description: HTTP error name
+                    type: string
+                  message:
+                    description: Human-readable error message
+                    type: string
+                required:
+                  - statusCode
+                  - error
+                  - message
+                type: object
+          description: Invalid Download ID, or your own S3 bucket or its role refused the delete. The download is kept.
+        "503":
+          content:
+            application/json:
+              schema:
+                properties:
+                  statusCode:
+                    description: HTTP status code
+                    type: integer
+                  error:
+                    description: HTTP error name
+                    type: string
+                  message:
+                    description: Human-readable error message
+                    type: string
+                required:
+                  - statusCode
+                  - error
+                  - message
+                type: object
+          description: The file could not be deleted. The download is kept, so retry the request.
   /v1/emails/domains:
     post:
       operationId: Inboxes_createDomain
@@ -1578,6 +1658,46 @@ paths:
       responses:
         "204":
           description: There is no content to send for this request, but the headers may be useful.
+        "400":
+          content:
+            application/json:
+              schema:
+                properties:
+                  statusCode:
+                    description: HTTP status code
+                    type: integer
+                  error:
+                    description: HTTP error name
+                    type: string
+                  message:
+                    description: Human-readable error message
+                    type: string
+                required:
+                  - statusCode
+                  - error
+                  - message
+                type: object
+          description: Invalid Extension ID, or your own S3 bucket or its role refused the delete. The extension is kept.
+        "503":
+          content:
+            application/json:
+              schema:
+                properties:
+                  statusCode:
+                    description: HTTP status code
+                    type: integer
+                  error:
+                    description: HTTP error name
+                    type: string
+                  message:
+                    description: Human-readable error message
+                    type: string
+                required:
+                  - statusCode
+                  - error
+                  - message
+                type: object
+          description: The file could not be deleted. The extension is kept, so retry the request.
   /v1/fetch:
     post:
       operationId: Fetch_create
@@ -1703,13 +1823,47 @@ paths:
           content:
             application/json:
               schema:
-                description: Free plan quota exceeded for the requested format.
+                properties:
+                  error:
+                    description: HTTP error name
+                    type: string
+                  id:
+                    description: Unique identifier for the fetch request
+                    type: string
+                  message:
+                    description: Human-readable error message
+                    type: string
+                  statusCode:
+                    description: HTTP status code
+                    type: integer
+                required:
+                  - statusCode
+                  - error
+                  - message
+                type: object
         "403":
           description: Access to the requested resource is forbidden.
           content:
             application/json:
               schema:
-                description: Access to the requested resource is forbidden.
+                properties:
+                  error:
+                    description: HTTP error name
+                    type: string
+                  id:
+                    description: Unique identifier for the fetch request
+                    type: string
+                  message:
+                    description: Human-readable error message
+                    type: string
+                  statusCode:
+                    description: HTTP status code
+                    type: integer
+                required:
+                  - statusCode
+                  - error
+                  - message
+                type: object
         "429":
           description: Concurrent fetch request limit exceeded.
           content:
@@ -5553,7 +5707,21 @@ paths:
           content:
             application/json:
               schema:
-                description: Too many previous secrets are still inside their grace window. Wait for one to expire, or retry with `revokeImmediately`.
+                properties:
+                  error:
+                    description: HTTP error name
+                    type: string
+                  message:
+                    description: Human-readable error message
+                    type: string
+                  statusCode:
+                    description: HTTP status code
+                    type: integer
+                required:
+                  - statusCode
+                  - error
+                  - message
+                type: object
       x-codeSamples:
         - lang: javascript
           label: Node.js
