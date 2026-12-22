@@ -390,927 +390,935 @@ namespace Browserbase
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SessionLiveUrls? Type88 { get; set; }
+        public global::Browserbase.SessionRiskPolicy? Type88 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Browserbase.SessionLiveUrlsPage>? Type89 { get; set; }
+        public global::Browserbase.SessionLiveUrls? Type89 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SessionLiveUrlsPage? Type90 { get; set; }
+        public global::System.Collections.Generic.IList<global::Browserbase.SessionLiveUrlsPage>? Type90 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SessionLog? Type91 { get; set; }
+        public global::Browserbase.SessionLiveUrlsPage? Type91 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SessionLogRequest? Type92 { get; set; }
+        public global::Browserbase.SessionLog? Type92 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SessionLogResponse? Type93 { get; set; }
+        public global::Browserbase.SessionLogRequest? Type93 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.StaticProxy? Type94 { get; set; }
+        public global::Browserbase.SessionLogResponse? Type94 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.Webhook? Type95 { get; set; }
+        public global::Browserbase.StaticProxy? Type95 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Browserbase.WebhookEventType>? Type96 { get; set; }
+        public global::Browserbase.Webhook? Type96 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.WebhookEventType? Type97 { get; set; }
+        public global::System.Collections.Generic.IList<global::Browserbase.WebhookEventType>? Type97 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.AgentsCreateRequest? Type98 { get; set; }
+        public global::Browserbase.WebhookEventType? Type98 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.AgentRunsCreateRequest? Type99 { get; set; }
+        public global::Browserbase.AgentsCreateRequest? Type99 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.AgentRunsCreateRequestBrowserSettings? Type100 { get; set; }
+        public global::Browserbase.AgentRunsCreateRequest? Type100 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.AgentRunsCreateRequestBrowserSettingsContext? Type101 { get; set; }
+        public global::Browserbase.AgentRunsCreateRequestBrowserSettings? Type101 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.AnyOf<global::System.Collections.Generic.IList<global::Browserbase.AnyOf<global::Browserbase.BrowserbaseProxyConfig, global::Browserbase.ExternalProxyConfig, global::Browserbase.NoneProxyConfig>>, bool?>? Type102 { get; set; }
+        public global::Browserbase.AgentRunsCreateRequestBrowserSettingsContext? Type102 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Browserbase.AnyOf<global::Browserbase.BrowserbaseProxyConfig, global::Browserbase.ExternalProxyConfig, global::Browserbase.NoneProxyConfig>>? Type103 { get; set; }
+        public global::Browserbase.AnyOf<global::System.Collections.Generic.IList<global::Browserbase.AnyOf<global::Browserbase.BrowserbaseProxyConfig, global::Browserbase.ExternalProxyConfig, global::Browserbase.NoneProxyConfig>>, bool?>? Type103 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.AnyOf<global::Browserbase.BrowserbaseProxyConfig, global::Browserbase.ExternalProxyConfig, global::Browserbase.NoneProxyConfig>? Type104 { get; set; }
+        public global::System.Collections.Generic.IList<global::Browserbase.AnyOf<global::Browserbase.BrowserbaseProxyConfig, global::Browserbase.ExternalProxyConfig, global::Browserbase.NoneProxyConfig>>? Type104 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.AgentRunsCreateRequestBrowserSettingsProxySettings? Type105 { get; set; }
+        public global::Browserbase.AnyOf<global::Browserbase.BrowserbaseProxyConfig, global::Browserbase.ExternalProxyConfig, global::Browserbase.NoneProxyConfig>? Type105 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::System.Guid>? Type106 { get; set; }
+        public global::Browserbase.AgentRunsCreateRequestBrowserSettingsProxySettings? Type106 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.Dictionary<string, global::Browserbase.AgentRunsCreateRequestVariables2>? Type107 { get; set; }
+        public global::System.Collections.Generic.IList<global::System.Guid>? Type107 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.AgentRunsCreateRequestVariables2? Type108 { get; set; }
+        public global::System.Collections.Generic.Dictionary<string, global::Browserbase.AgentRunsCreateRequestVariables2>? Type108 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.AgentRunsResumeRequest? Type109 { get; set; }
+        public global::Browserbase.AgentRunsCreateRequestVariables2? Type109 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.Dictionary<string, global::Browserbase.AgentRunsResumeRequestVariables2>? Type110 { get; set; }
+        public global::Browserbase.AgentRunsResumeRequest? Type110 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.AgentRunsResumeRequestVariables2? Type111 { get; set; }
+        public global::System.Collections.Generic.Dictionary<string, global::Browserbase.AgentRunsResumeRequestVariables2>? Type111 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.AgentsUpdateRequest? Type112 { get; set; }
+        public global::Browserbase.AgentRunsResumeRequestVariables2? Type112 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.CertificatesUploadRequest? Type113 { get; set; }
+        public global::Browserbase.AgentsUpdateRequest? Type113 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public byte[]? Type114 { get; set; }
+        public global::Browserbase.CertificatesUploadRequest? Type114 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.ContextsCreateRequest? Type115 { get; set; }
+        public byte[]? Type115 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.InboxesCreateDomainRequest? Type116 { get; set; }
+        public global::Browserbase.ContextsCreateRequest? Type116 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.InboxesCreateRequest? Type117 { get; set; }
+        public global::Browserbase.InboxesCreateDomainRequest? Type117 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.InboxesUpdateRequest? Type118 { get; set; }
+        public global::Browserbase.InboxesCreateRequest? Type118 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.ExtensionsUploadRequest? Type119 { get; set; }
+        public global::Browserbase.InboxesUpdateRequest? Type119 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.FetchCreateRequest? Type120 { get; set; }
+        public global::Browserbase.ExtensionsUploadRequest? Type120 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.AnyOf<global::Browserbase.FetchCreateRequestFormatVariant1?, global::Browserbase.FetchCreateRequestFormatVariant2?, global::Browserbase.FetchCreateRequestFormatVariant3?>? Type121 { get; set; }
+        public global::Browserbase.FetchCreateRequest? Type121 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.FetchCreateRequestFormatVariant1? Type122 { get; set; }
+        public global::Browserbase.AnyOf<global::Browserbase.FetchCreateRequestFormatVariant1?, global::Browserbase.FetchCreateRequestFormatVariant2?, global::Browserbase.FetchCreateRequestFormatVariant3?>? Type122 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.FetchCreateRequestFormatVariant2? Type123 { get; set; }
+        public global::Browserbase.FetchCreateRequestFormatVariant1? Type123 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.FetchCreateRequestFormatVariant3? Type124 { get; set; }
+        public global::Browserbase.FetchCreateRequestFormatVariant2? Type124 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.FunctionsInvokeRequest? Type125 { get; set; }
+        public global::Browserbase.FetchCreateRequestFormatVariant3? Type125 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.FunctionsInvokeRequestSessionCreateParams? Type126 { get; set; }
+        public global::Browserbase.FunctionsInvokeRequest? Type126 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.FunctionsInvokeRequestSessionCreateParamsBrowserSettings? Type127 { get; set; }
+        public global::Browserbase.FunctionsInvokeRequestSessionCreateParams? Type127 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.FunctionsInvokeRequestSessionCreateParamsBrowserSettingsContext? Type128 { get; set; }
+        public global::Browserbase.FunctionsInvokeRequestSessionCreateParamsBrowserSettings? Type128 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.FunctionsInvokeRequestSessionCreateParamsBrowserSettingsViewport? Type129 { get; set; }
+        public global::Browserbase.FunctionsInvokeRequestSessionCreateParamsBrowserSettingsContext? Type129 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.FunctionsInvokeRequestSessionCreateParamsBrowserSettingsOs? Type130 { get; set; }
+        public global::Browserbase.FunctionsInvokeRequestSessionCreateParamsBrowserSettingsViewport? Type130 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.FunctionsInvokeRequestSessionCreateParamsBrowserSettingsSize? Type131 { get; set; }
+        public global::Browserbase.FunctionsInvokeRequestSessionCreateParamsBrowserSettingsOs? Type131 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.FunctionsInvokeRequestSessionCreateParamsProxySettings? Type132 { get; set; }
+        public global::Browserbase.FunctionsInvokeRequestSessionCreateParamsBrowserSettingsSize? Type132 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.FunctionsAttachSecretRequest? Type133 { get; set; }
+        public global::Browserbase.FunctionsInvokeRequestSessionCreateParamsProxySettings? Type133 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.LabelsCreateRequest? Type134 { get; set; }
+        public global::Browserbase.FunctionsAttachSecretRequest? Type134 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.LabelsUpdateRequest? Type135 { get; set; }
+        public global::Browserbase.LabelsCreateRequest? Type135 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.NavigationPoliciesCreateRequest? Type136 { get; set; }
+        public global::Browserbase.LabelsUpdateRequest? Type136 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.NavigationPoliciesCreateRequestDefaultDecision? Type137 { get; set; }
+        public global::Browserbase.NavigationPoliciesCreateRequest? Type137 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Browserbase.NavigationPoliciesCreateRequestAllowedCategorie>? Type138 { get; set; }
+        public global::Browserbase.NavigationPoliciesCreateRequestDefaultDecision? Type138 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.NavigationPoliciesCreateRequestAllowedCategorie? Type139 { get; set; }
+        public global::System.Collections.Generic.IList<global::Browserbase.NavigationPoliciesCreateRequestAllowedCategorie>? Type139 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Browserbase.NavigationPoliciesCreateRequestBlockedCategorie>? Type140 { get; set; }
+        public global::Browserbase.NavigationPoliciesCreateRequestAllowedCategorie? Type140 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.NavigationPoliciesCreateRequestBlockedCategorie? Type141 { get; set; }
+        public global::System.Collections.Generic.IList<global::Browserbase.NavigationPoliciesCreateRequestBlockedCategorie>? Type141 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.NavigationPoliciesCreateRequestUnknownDomainBehavior? Type142 { get; set; }
+        public global::Browserbase.NavigationPoliciesCreateRequestBlockedCategorie? Type142 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Browserbase.NavigationPoliciesCreateRequestDomainOverride>? Type143 { get; set; }
+        public global::Browserbase.NavigationPoliciesCreateRequestUnknownDomainBehavior? Type143 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.NavigationPoliciesCreateRequestDomainOverride? Type144 { get; set; }
+        public global::System.Collections.Generic.IList<global::Browserbase.NavigationPoliciesCreateRequestDomainOverride>? Type144 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.NavigationPoliciesCreateRequestDomainOverrideDecision? Type145 { get; set; }
+        public global::Browserbase.NavigationPoliciesCreateRequestDomainOverride? Type145 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.NavigationPoliciesUpdateRequest? Type146 { get; set; }
+        public global::Browserbase.NavigationPoliciesCreateRequestDomainOverrideDecision? Type146 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.NavigationPoliciesUpdateRequestDefaultDecision? Type147 { get; set; }
+        public global::Browserbase.NavigationPoliciesUpdateRequest? Type147 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Browserbase.NavigationPoliciesUpdateRequestAllowedCategorie>? Type148 { get; set; }
+        public global::Browserbase.NavigationPoliciesUpdateRequestDefaultDecision? Type148 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.NavigationPoliciesUpdateRequestAllowedCategorie? Type149 { get; set; }
+        public global::System.Collections.Generic.IList<global::Browserbase.NavigationPoliciesUpdateRequestAllowedCategorie>? Type149 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Browserbase.NavigationPoliciesUpdateRequestBlockedCategorie>? Type150 { get; set; }
+        public global::Browserbase.NavigationPoliciesUpdateRequestAllowedCategorie? Type150 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.NavigationPoliciesUpdateRequestBlockedCategorie? Type151 { get; set; }
+        public global::System.Collections.Generic.IList<global::Browserbase.NavigationPoliciesUpdateRequestBlockedCategorie>? Type151 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.NavigationPoliciesUpdateRequestUnknownDomainBehavior? Type152 { get; set; }
+        public global::Browserbase.NavigationPoliciesUpdateRequestBlockedCategorie? Type152 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Browserbase.NavigationPoliciesUpdateRequestDomainOverride>? Type153 { get; set; }
+        public global::Browserbase.NavigationPoliciesUpdateRequestUnknownDomainBehavior? Type153 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.NavigationPoliciesUpdateRequestDomainOverride? Type154 { get; set; }
+        public global::System.Collections.Generic.IList<global::Browserbase.NavigationPoliciesUpdateRequestDomainOverride>? Type154 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.NavigationPoliciesUpdateRequestDomainOverrideDecision? Type155 { get; set; }
+        public global::Browserbase.NavigationPoliciesUpdateRequestDomainOverride? Type155 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SearchWebRequest? Type156 { get; set; }
+        public global::Browserbase.NavigationPoliciesUpdateRequestDomainOverrideDecision? Type156 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SearchWebRequestCategory? Type157 { get; set; }
+        public global::Browserbase.SearchWebRequest? Type157 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.AnyOf<global::Browserbase.SearchWebRequestProviderVariant1?, global::Browserbase.SearchWebRequestProviderVariant2?>? Type158 { get; set; }
+        public global::Browserbase.SearchWebRequestCategory? Type158 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SearchWebRequestProviderVariant1? Type159 { get; set; }
+        public global::Browserbase.AnyOf<global::Browserbase.SearchWebRequestProviderVariant1?, global::Browserbase.SearchWebRequestProviderVariant2?>? Type159 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SearchWebRequestProviderVariant2? Type160 { get; set; }
+        public global::Browserbase.SearchWebRequestProviderVariant1? Type160 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SearchWebRequestModeVariant1? Type161 { get; set; }
+        public global::Browserbase.SearchWebRequestProviderVariant2? Type161 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SearchWebRequestModeVariant2? Type162 { get; set; }
+        public global::Browserbase.SearchWebRequestModeVariant1? Type162 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SearchWebRequestModeVariant3? Type163 { get; set; }
+        public global::Browserbase.SearchWebRequestModeVariant2? Type163 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SearchWebRequestModeVariant4? Type164 { get; set; }
+        public global::Browserbase.SearchWebRequestModeVariant3? Type164 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SearchWebRequestEnum? Type165 { get; set; }
+        public global::Browserbase.SearchWebRequestModeVariant4? Type165 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SearchWebRequestEnumProvider? Type166 { get; set; }
+        public global::Browserbase.SearchWebRequestEnum? Type166 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.AnyOf<global::Browserbase.SearchWebRequestEnumModeVariant1?, global::Browserbase.SearchWebRequestEnumModeVariant2?>? Type167 { get; set; }
+        public global::Browserbase.SearchWebRequestEnumProvider? Type167 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SearchWebRequestEnumModeVariant1? Type168 { get; set; }
+        public global::Browserbase.AnyOf<global::Browserbase.SearchWebRequestEnumModeVariant1?, global::Browserbase.SearchWebRequestEnumModeVariant2?>? Type168 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SearchWebRequestEnumModeVariant2? Type169 { get; set; }
+        public global::Browserbase.SearchWebRequestEnumModeVariant1? Type169 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SearchWebRequestEnum2? Type170 { get; set; }
+        public global::Browserbase.SearchWebRequestEnumModeVariant2? Type170 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SearchWebRequestEnumProvider2? Type171 { get; set; }
+        public global::Browserbase.SearchWebRequestEnum2? Type171 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.AnyOf<global::Browserbase.SearchWebRequestEnumModeVariant1?, global::Browserbase.SearchWebRequestEnumModeVariant22?, global::Browserbase.SearchWebRequestEnumModeVariant3?>? Type172 { get; set; }
+        public global::Browserbase.SearchWebRequestEnumProvider2? Type172 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SearchWebRequestEnumModeVariant22? Type173 { get; set; }
+        public global::Browserbase.AnyOf<global::Browserbase.SearchWebRequestEnumModeVariant1?, global::Browserbase.SearchWebRequestEnumModeVariant22?, global::Browserbase.SearchWebRequestEnumModeVariant3?>? Type173 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SearchWebRequestEnumModeVariant3? Type174 { get; set; }
+        public global::Browserbase.SearchWebRequestEnumModeVariant22? Type174 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SearchWebRequestEnum3? Type175 { get; set; }
+        public global::Browserbase.SearchWebRequestEnumModeVariant3? Type175 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SecretsCreateRequest? Type176 { get; set; }
+        public global::Browserbase.SearchWebRequestEnum3? Type176 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SecretsUpdateRequest? Type177 { get; set; }
+        public global::Browserbase.SecretsCreateRequest? Type177 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SessionsCreateRequest? Type178 { get; set; }
+        public global::Browserbase.SecretsUpdateRequest? Type178 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SessionsCreateRequestBrowserSettings? Type179 { get; set; }
+        public global::Browserbase.SessionsCreateRequest? Type179 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SessionsCreateRequestBrowserSettingsContext? Type180 { get; set; }
+        public global::Browserbase.SessionsCreateRequestBrowserSettings? Type180 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SessionsCreateRequestBrowserSettingsViewport? Type181 { get; set; }
+        public global::Browserbase.SessionsCreateRequestBrowserSettingsContext? Type181 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SessionsCreateRequestBrowserSettingsOs? Type182 { get; set; }
+        public global::Browserbase.SessionsCreateRequestBrowserSettingsViewport? Type182 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SessionsCreateRequestBrowserSettingsSize? Type183 { get; set; }
+        public global::Browserbase.SessionsCreateRequestBrowserSettingsOs? Type183 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SessionsCreateRequestProxySettings? Type184 { get; set; }
+        public global::Browserbase.SessionsCreateRequestBrowserSettingsSize? Type184 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SessionsCreateRequestRegion? Type185 { get; set; }
+        public global::Browserbase.SessionsCreateRequestProxySettings? Type185 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SessionsUpdateRequest? Type186 { get; set; }
+        public global::Browserbase.SessionsCreateRequestRegion? Type186 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SessionsUpdateRequestStatus? Type187 { get; set; }
+        public global::Browserbase.SessionsUpdateRequest? Type187 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SessionsSetLabelsRequest? Type188 { get; set; }
+        public global::Browserbase.SessionsUpdateRequestStatus? Type188 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SessionsUploadFileRequest? Type189 { get; set; }
+        public global::Browserbase.SessionsSetLabelsRequest? Type189 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.WebhooksCreateRequest? Type190 { get; set; }
+        public global::Browserbase.SessionsUploadFileRequest? Type190 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Browserbase.WebhooksCreateRequestEventType>? Type191 { get; set; }
+        public global::Browserbase.WebhooksCreateRequest? Type191 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.WebhooksCreateRequestEventType? Type192 { get; set; }
+        public global::System.Collections.Generic.IList<global::Browserbase.WebhooksCreateRequestEventType>? Type192 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.WebhooksUpdateRequest? Type193 { get; set; }
+        public global::Browserbase.WebhooksCreateRequestEventType? Type193 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Browserbase.WebhooksUpdateRequestEventType>? Type194 { get; set; }
+        public global::Browserbase.WebhooksUpdateRequest? Type194 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.WebhooksUpdateRequestEventType? Type195 { get; set; }
+        public global::System.Collections.Generic.IList<global::Browserbase.WebhooksUpdateRequestEventType>? Type195 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.WebhooksRotateSecretRequest? Type196 { get; set; }
+        public global::Browserbase.WebhooksUpdateRequestEventType? Type196 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.AgentRunsListStatus? Type197 { get; set; }
+        public global::Browserbase.WebhooksRotateSecretRequest? Type197 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SessionsListStatus? Type198 { get; set; }
+        public global::Browserbase.AgentRunsListStatus? Type198 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.AgentsListResponse? Type199 { get; set; }
+        public global::Browserbase.SessionsListStatus? Type199 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Browserbase.Agent>? Type200 { get; set; }
+        public global::Browserbase.AgentsListResponse? Type200 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.AgentRunsListResponse? Type201 { get; set; }
+        public global::System.Collections.Generic.IList<global::Browserbase.Agent>? Type201 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Browserbase.AgentRun>? Type202 { get; set; }
+        public global::Browserbase.AgentRunsListResponse? Type202 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.AgentRunsMessagesResponse? Type203 { get; set; }
+        public global::System.Collections.Generic.IList<global::Browserbase.AgentRun>? Type203 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Browserbase.AgentRunsMessagesResponseDataItem>? Type204 { get; set; }
+        public global::Browserbase.AgentRunsMessagesResponse? Type204 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.AgentRunsMessagesResponseDataItem? Type205 { get; set; }
+        public global::System.Collections.Generic.IList<global::Browserbase.AgentRunsMessagesResponseDataItem>? Type205 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.AgentRunsMessagesResponseDataItemMessage? Type206 { get; set; }
+        public global::Browserbase.AgentRunsMessagesResponseDataItem? Type206 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.AgentRunsMessagesResponseDataItemMessageRole? Type207 { get; set; }
+        public global::Browserbase.AgentRunsMessagesResponseDataItemMessage? Type207 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.OneOf<string, global::System.Collections.Generic.IList<global::Browserbase.AgentRunsMessagesResponseDataItemMessageContentVariant2Item>>? Type208 { get; set; }
+        public global::Browserbase.AgentRunsMessagesResponseDataItemMessageRole? Type208 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Browserbase.AgentRunsMessagesResponseDataItemMessageContentVariant2Item>? Type209 { get; set; }
+        public global::Browserbase.OneOf<string, global::System.Collections.Generic.IList<global::Browserbase.AgentRunsMessagesResponseDataItemMessageContentVariant2Item>>? Type209 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.AgentRunsMessagesResponseDataItemMessageContentVariant2Item? Type210 { get; set; }
+        public global::System.Collections.Generic.IList<global::Browserbase.AgentRunsMessagesResponseDataItemMessageContentVariant2Item>? Type210 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Browserbase.Certificate>? Type211 { get; set; }
+        public global::Browserbase.AgentRunsMessagesResponseDataItemMessageContentVariant2Item? Type211 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.CertificatesDeleteResponse? Type212 { get; set; }
+        public global::System.Collections.Generic.IList<global::Browserbase.Certificate>? Type212 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.ContextsCreateResponse? Type213 { get; set; }
+        public global::Browserbase.CertificatesDeleteResponse? Type213 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public byte? Type214 { get; set; }
+        public global::Browserbase.ContextsCreateResponse? Type214 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.ContextsListCookiesResponse? Type215 { get; set; }
+        public byte? Type215 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Browserbase.ContextCookie>? Type216 { get; set; }
+        public global::Browserbase.ContextsListCookiesResponse? Type216 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.DownloadsListResponse? Type217 { get; set; }
+        public global::System.Collections.Generic.IList<global::Browserbase.ContextCookie>? Type217 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Browserbase.Download>? Type218 { get; set; }
+        public global::Browserbase.DownloadsListResponse? Type218 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.DownloadsDeleteResponse? Type219 { get; set; }
+        public global::System.Collections.Generic.IList<global::Browserbase.Download>? Type219 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.InboxesListDomainsResponse? Type220 { get; set; }
+        public global::Browserbase.DownloadsGetResponse? Type220 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Browserbase.ListedEmailDomain>? Type221 { get; set; }
+        public global::Browserbase.DownloadsDeleteResponse? Type221 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.InboxesListResponse? Type222 { get; set; }
+        public global::Browserbase.InboxesListDomainsResponse? Type222 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Browserbase.Inbox>? Type223 { get; set; }
+        public global::System.Collections.Generic.IList<global::Browserbase.ListedEmailDomain>? Type223 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.InboxesListMessagesResponse? Type224 { get; set; }
+        public global::Browserbase.InboxesListResponse? Type224 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Browserbase.InboxMessage>? Type225 { get; set; }
+        public global::System.Collections.Generic.IList<global::Browserbase.Inbox>? Type225 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.ExtensionsDeleteResponse? Type226 { get; set; }
+        public global::Browserbase.InboxesListMessagesResponse? Type226 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.FetchCreateResponse? Type227 { get; set; }
+        public global::System.Collections.Generic.IList<global::Browserbase.InboxMessage>? Type227 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.Dictionary<string, string>? Type228 { get; set; }
+        public global::Browserbase.ExtensionsDeleteResponse? Type228 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.AnyOf<string, object>? Type229 { get; set; }
+        public global::Browserbase.FetchCreateResponse? Type229 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.FetchCreateResponse2? Type230 { get; set; }
+        public global::System.Collections.Generic.Dictionary<string, string>? Type230 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.FetchCreateResponse3? Type231 { get; set; }
+        public global::Browserbase.AnyOf<string, object>? Type231 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.FetchCreateResponse4? Type232 { get; set; }
+        public global::Browserbase.FetchCreateResponse2? Type232 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.FetchCreateResponse5? Type233 { get; set; }
+        public global::Browserbase.FetchCreateResponse3? Type233 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.FetchCreateResponse6? Type234 { get; set; }
+        public global::Browserbase.FetchCreateResponse4? Type234 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.FetchCreateResponse7? Type235 { get; set; }
+        public global::Browserbase.FetchCreateResponse5? Type235 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.FetchCreateResponse8? Type236 { get; set; }
+        public global::Browserbase.FetchCreateResponse6? Type236 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.FunctionsListResponse? Type237 { get; set; }
+        public global::Browserbase.FetchCreateResponse7? Type237 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Browserbase.Function>? Type238 { get; set; }
+        public global::Browserbase.FetchCreateResponse8? Type238 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.FunctionBuildsListResponse? Type239 { get; set; }
+        public global::Browserbase.FunctionsListResponse? Type239 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Browserbase.FunctionBuild>? Type240 { get; set; }
+        public global::System.Collections.Generic.IList<global::Browserbase.Function>? Type240 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.FunctionBuildsGetLogsResponse? Type241 { get; set; }
+        public global::Browserbase.FunctionBuildsListResponse? Type241 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Browserbase.FunctionBuildLog>? Type242 { get; set; }
+        public global::System.Collections.Generic.IList<global::Browserbase.FunctionBuild>? Type242 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.AllOf<global::Browserbase.Invocation, global::Browserbase.InvocationsGetResponse2>? Type243 { get; set; }
+        public global::Browserbase.FunctionBuildsGetLogsResponse? Type243 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.InvocationsGetResponse2? Type244 { get; set; }
+        public global::System.Collections.Generic.IList<global::Browserbase.FunctionBuildLog>? Type244 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.InvocationsGetResponseCause? Type245 { get; set; }
+        public global::Browserbase.AllOf<global::Browserbase.Invocation, global::Browserbase.InvocationsGetResponse2>? Type245 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.InvocationsGetResponseCauseCode? Type246 { get; set; }
+        public global::Browserbase.InvocationsGetResponse2? Type246 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.InvocationsGetLogsResponse? Type247 { get; set; }
+        public global::Browserbase.InvocationsGetResponseCause? Type247 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Browserbase.InvocationLog>? Type248 { get; set; }
+        public global::Browserbase.InvocationsGetResponseCauseCode? Type248 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.FunctionVersionsListInvocationsResponse? Type249 { get; set; }
+        public global::Browserbase.InvocationsGetLogsResponse? Type249 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Browserbase.Invocation>? Type250 { get; set; }
+        public global::System.Collections.Generic.IList<global::Browserbase.InvocationLog>? Type250 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.FunctionsDeleteResponse? Type251 { get; set; }
+        public global::Browserbase.FunctionVersionsListInvocationsResponse? Type251 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.FunctionsRecoverResponse? Type252 { get; set; }
+        public global::System.Collections.Generic.IList<global::Browserbase.Invocation>? Type252 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.FunctionsListSecretsResponse? Type253 { get; set; }
+        public global::Browserbase.FunctionsDeleteResponse? Type253 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Browserbase.Secret>? Type254 { get; set; }
+        public global::Browserbase.FunctionsRecoverResponse? Type254 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.FunctionsListSecretsResponse2? Type255 { get; set; }
+        public global::Browserbase.FunctionsListSecretsResponse? Type255 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.FunctionsListSecretsResponse3? Type256 { get; set; }
+        public global::System.Collections.Generic.IList<global::Browserbase.Secret>? Type256 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.FunctionsAttachSecretResponse? Type257 { get; set; }
+        public global::Browserbase.FunctionsListSecretsResponse2? Type257 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.FunctionsDetachSecretResponse? Type258 { get; set; }
+        public global::Browserbase.FunctionsListSecretsResponse3? Type258 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.FunctionsListVersionsResponse? Type259 { get; set; }
+        public global::Browserbase.FunctionsAttachSecretResponse? Type259 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Browserbase.FunctionVersion>? Type260 { get; set; }
+        public global::Browserbase.FunctionsDetachSecretResponse? Type260 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.LabelsListResponse? Type261 { get; set; }
+        public global::Browserbase.FunctionsListVersionsResponse? Type261 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Browserbase.Label>? Type262 { get; set; }
+        public global::System.Collections.Generic.IList<global::Browserbase.FunctionVersion>? Type262 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.LabelsListResponse2? Type263 { get; set; }
+        public global::Browserbase.LabelsListResponse? Type263 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.LabelsCreateResponse? Type264 { get; set; }
+        public global::System.Collections.Generic.IList<global::Browserbase.Label>? Type264 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.LabelsUpdateResponse? Type265 { get; set; }
+        public global::Browserbase.LabelsListResponse2? Type265 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.LabelsDeleteResponse? Type266 { get; set; }
+        public global::Browserbase.LabelsCreateResponse? Type266 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.NavigationPoliciesListResponse? Type267 { get; set; }
+        public global::Browserbase.LabelsUpdateResponse? Type267 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Browserbase.NavigationPolicy>? Type268 { get; set; }
+        public global::Browserbase.LabelsDeleteResponse? Type268 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Browserbase.Project>? Type269 { get; set; }
+        public global::Browserbase.NavigationPoliciesListResponse? Type269 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SearchWebResponse? Type270 { get; set; }
+        public global::System.Collections.Generic.IList<global::Browserbase.NavigationPolicy>? Type270 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SearchWebResponseProvider? Type271 { get; set; }
+        public global::System.Collections.Generic.IList<global::Browserbase.Project>? Type271 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SearchWebResponseMode? Type272 { get; set; }
+        public global::Browserbase.SearchWebResponse? Type272 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Browserbase.SearchWebResponseResult>? Type273 { get; set; }
+        public global::Browserbase.SearchWebResponseProvider? Type273 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SearchWebResponseResult? Type274 { get; set; }
+        public global::Browserbase.SearchWebResponseMode? Type274 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SecretsListResponse? Type275 { get; set; }
+        public global::System.Collections.Generic.IList<global::Browserbase.SearchWebResponseResult>? Type275 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SecretsListResponse2? Type276 { get; set; }
+        public global::Browserbase.SearchWebResponseResult? Type276 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SecretsCreateResponse? Type277 { get; set; }
+        public global::Browserbase.SecretsListResponse? Type277 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SecretsGetResponse? Type278 { get; set; }
+        public global::Browserbase.SecretsListResponse2? Type278 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SecretsDeleteResponse? Type279 { get; set; }
+        public global::Browserbase.SecretsCreateResponse? Type279 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SecretsUpdateResponse? Type280 { get; set; }
+        public global::Browserbase.SecretsGetResponse? Type280 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Browserbase.Session>? Type281 { get; set; }
+        public global::Browserbase.SecretsDeleteResponse? Type281 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.AllOf<global::Browserbase.Session, global::Browserbase.SessionsCreateResponse2>? Type282 { get; set; }
+        public global::Browserbase.SecretsUpdateResponse? Type282 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SessionsCreateResponse2? Type283 { get; set; }
+        public global::System.Collections.Generic.IList<global::Browserbase.Session>? Type283 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.AllOf<global::Browserbase.Session, global::Browserbase.SessionsGetResponse2>? Type284 { get; set; }
+        public global::Browserbase.AllOf<global::Browserbase.Session, global::Browserbase.SessionsCreateResponse2>? Type284 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SessionsGetResponse2? Type285 { get; set; }
+        public global::Browserbase.SessionsCreateResponse2? Type285 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Browserbase.SessionsGetResponseLabel>? Type286 { get; set; }
+        public global::Browserbase.AllOf<global::Browserbase.Session, global::Browserbase.SessionsGetResponse2>? Type286 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SessionsGetResponseLabel? Type287 { get; set; }
+        public global::Browserbase.SessionsGetResponse2? Type287 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SessionsSetLabelsResponse? Type288 { get; set; }
+        public global::System.Collections.Generic.IList<global::Browserbase.SessionsGetResponseLabel>? Type288 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SessionsSetLabelsResponse2? Type289 { get; set; }
+        public global::Browserbase.SessionsGetResponseLabel? Type289 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SessionsSetLabelsResponse3? Type290 { get; set; }
+        public global::Browserbase.SessionsSetLabelsResponse? Type290 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SessionsSetLabelsResponse4? Type291 { get; set; }
+        public global::Browserbase.SessionsSetLabelsResponse2? Type291 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SessionsSetLabelsResponse5? Type292 { get; set; }
+        public global::Browserbase.SessionsSetLabelsResponse3? Type292 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Browserbase.SessionLog>? Type293 { get; set; }
+        public global::Browserbase.SessionsSetLabelsResponse4? Type293 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SessionsCreateRecordingDownloadsResponse? Type294 { get; set; }
+        public global::Browserbase.SessionsSetLabelsResponse5? Type294 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Browserbase.RecordingDownload>? Type295 { get; set; }
+        public global::System.Collections.Generic.IList<global::Browserbase.SessionLog>? Type295 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SessionsCreateRecordingDownloadsResponse2? Type296 { get; set; }
+        public global::Browserbase.SessionsCreateRecordingDownloadsResponse? Type296 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SessionsCreateRecordingDownloadsResponse3? Type297 { get; set; }
+        public global::System.Collections.Generic.IList<global::Browserbase.RecordingDownload>? Type297 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SessionsCreateRecordingDownloadsResponse4? Type298 { get; set; }
+        public global::Browserbase.SessionsCreateRecordingDownloadsResponse2? Type298 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SessionsCreateRecordingDownloadsResponse5? Type299 { get; set; }
+        public global::Browserbase.SessionsCreateRecordingDownloadsResponse3? Type299 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SessionsCreateRecordingDownloadsResponse6? Type300 { get; set; }
+        public global::Browserbase.SessionsCreateRecordingDownloadsResponse4? Type300 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SessionsListRecordingDownloadsResponse? Type301 { get; set; }
+        public global::Browserbase.SessionsCreateRecordingDownloadsResponse5? Type301 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SessionsListRecordingDownloadsResponse2? Type302 { get; set; }
+        public global::Browserbase.SessionsCreateRecordingDownloadsResponse6? Type302 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SessionsListRecordingDownloadsResponse3? Type303 { get; set; }
+        public global::Browserbase.SessionsListRecordingDownloadsResponse? Type303 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SessionsListRecordingDownloadsResponse4? Type304 { get; set; }
+        public global::Browserbase.SessionsListRecordingDownloadsResponse2? Type304 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SessionsListRecordingDownloadsResponse5? Type305 { get; set; }
+        public global::Browserbase.SessionsListRecordingDownloadsResponse3? Type305 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SessionsListRecordingDownloadsResponse6? Type306 { get; set; }
+        public global::Browserbase.SessionsListRecordingDownloadsResponse4? Type306 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SessionsGetReplayResponse? Type307 { get; set; }
+        public global::Browserbase.SessionsListRecordingDownloadsResponse5? Type307 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Browserbase.ReplayPage>? Type308 { get; set; }
+        public global::Browserbase.SessionsListRecordingDownloadsResponse6? Type308 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.SessionsUploadFileResponse? Type309 { get; set; }
+        public global::Browserbase.SessionsGetReplayResponse? Type309 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.StaticProxiesListResponse? Type310 { get; set; }
+        public global::System.Collections.Generic.IList<global::Browserbase.ReplayPage>? Type310 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Browserbase.StaticProxy>? Type311 { get; set; }
+        public global::Browserbase.SessionsUploadFileResponse? Type311 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.StaticProxiesListResponse2? Type312 { get; set; }
+        public global::Browserbase.StaticProxiesListResponse? Type312 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.AllOf<global::Browserbase.Webhook, global::Browserbase.WebhooksCreateResponse2>? Type313 { get; set; }
+        public global::System.Collections.Generic.IList<global::Browserbase.StaticProxy>? Type313 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.WebhooksCreateResponse2? Type314 { get; set; }
+        public global::Browserbase.StaticProxiesListResponse2? Type314 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.WebhooksListResponse? Type315 { get; set; }
+        public global::Browserbase.AllOf<global::Browserbase.Webhook, global::Browserbase.WebhooksCreateResponse2>? Type315 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Browserbase.Webhook>? Type316 { get; set; }
+        public global::Browserbase.WebhooksCreateResponse2? Type316 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.WebhooksRotateSecretResponse? Type317 { get; set; }
+        public global::Browserbase.WebhooksListResponse? Type317 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Browserbase.WebhooksRotateSecretResponse2? Type318 { get; set; }
+        public global::System.Collections.Generic.IList<global::Browserbase.Webhook>? Type318 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Browserbase.WebhooksRotateSecretResponse? Type319 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Browserbase.WebhooksRotateSecretResponse2? Type320 { get; set; }
 
         /// <summary>
         ///

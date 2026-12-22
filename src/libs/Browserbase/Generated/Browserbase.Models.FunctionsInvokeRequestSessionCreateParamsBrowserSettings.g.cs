@@ -85,7 +85,7 @@ namespace Browserbase
         public global::Browserbase.FunctionsInvokeRequestSessionCreateParamsBrowserSettingsOs? Os { get; set; }
 
         /// <summary>
-        /// Size of the browser. Larger sizes provide more resources to improve performance for intensive tasks. Defaults to `regular`.<br/>
+        /// Size of the browser. Larger sizes provide more resources to improve performance for intensive tasks. Defaults to `regular`. Browserbase records `large` and `xlarge` sessions as a single video of all tabs; see [Large and xlarge sessions](https://docs.browserbase.com/platform/browser/observability/session-replay#large-and-xlarge-sessions).<br/>
         /// Default Value: regular
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("size")]
@@ -152,7 +152,7 @@ namespace Browserbase
         /// Operating system for stealth mode. Valid values: windows, mac, linux, mobile, tablet
         /// </param>
         /// <param name="size">
-        /// Size of the browser. Larger sizes provide more resources to improve performance for intensive tasks. Defaults to `regular`.<br/>
+        /// Size of the browser. Larger sizes provide more resources to improve performance for intensive tasks. Defaults to `regular`. Browserbase records `large` and `xlarge` sessions as a single video of all tabs; see [Large and xlarge sessions](https://docs.browserbase.com/platform/browser/observability/session-replay#large-and-xlarge-sessions).<br/>
         /// Default Value: regular
         /// </param>
         /// <param name="allowedDomains">

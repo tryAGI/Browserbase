@@ -106,6 +106,12 @@ namespace Browserbase
         public object? UserMetadata { get; set; }
 
         /// <summary>
+        /// The navigation policy the Session ran under. Absent when the Session ran without a navigation policy.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("riskPolicy")]
+        public global::Browserbase.SessionRiskPolicy? RiskPolicy { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -142,6 +148,9 @@ namespace Browserbase
         /// <param name="userMetadata">
         /// Arbitrary user metadata to attach to the session. To learn more about user metadata, see [User Metadata](/features/sessions#user-metadata).
         /// </param>
+        /// <param name="riskPolicy">
+        /// The navigation policy the Session ran under. Absent when the Session ran without a navigation policy.
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -159,7 +168,8 @@ namespace Browserbase
             global::System.DateTime? endedAt,
             global::Browserbase.SessionSize? size,
             string? contextId,
-            object? userMetadata)
+            object? userMetadata,
+            global::Browserbase.SessionRiskPolicy? riskPolicy)
         {
             this.Id = id ?? throw new global::System.ArgumentNullException(nameof(id));
             this.CreatedAt = createdAt;
@@ -175,6 +185,7 @@ namespace Browserbase
             this.ContextId = contextId;
             this.Region = region;
             this.UserMetadata = userMetadata;
+            this.RiskPolicy = riskPolicy;
         }
 
         /// <summary>

@@ -95,6 +95,12 @@ namespace Browserbase
         public required global::System.DateTime UpdatedAt { get; set; }
 
         /// <summary>
+        /// Counts the policy's contents: one more each time you update it. Version 1 is the policy when you created it, or as it stood when versions began for older policies. A session records the version it ran under, which you can read back with Get a Navigation Policy Version.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("version")]
+        public int? Version { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -135,6 +141,9 @@ namespace Browserbase
         /// </param>
         /// <param name="createdAt"></param>
         /// <param name="updatedAt"></param>
+        /// <param name="version">
+        /// Counts the policy's contents: one more each time you update it. Version 1 is the policy when you created it, or as it stood when versions began for older policies. A session records the version it ran under, which you can read back with Get a Navigation Policy Version.
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -150,7 +159,8 @@ namespace Browserbase
             global::Browserbase.NavigationPolicyUnknownDomainBehavior unknownDomainBehavior,
             global::System.Collections.Generic.IList<global::Browserbase.NavigationPolicyDomainOverride> domainOverrides,
             global::System.DateTime createdAt,
-            global::System.DateTime updatedAt)
+            global::System.DateTime updatedAt,
+            int? version)
         {
             this.Id = id ?? throw new global::System.ArgumentNullException(nameof(id));
             this.ProjectId = projectId ?? throw new global::System.ArgumentNullException(nameof(projectId));
@@ -164,6 +174,7 @@ namespace Browserbase
             this.DomainOverrides = domainOverrides ?? throw new global::System.ArgumentNullException(nameof(domainOverrides));
             this.CreatedAt = createdAt;
             this.UpdatedAt = updatedAt;
+            this.Version = version;
         }
 
         /// <summary>
