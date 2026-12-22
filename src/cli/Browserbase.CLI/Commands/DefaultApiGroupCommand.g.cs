@@ -61,6 +61,7 @@ internal static partial class DefaultApiGroupCommand
                          command.Subcommands.Add(NavigationPoliciesCreateCommandApiCommand.Create());
                          command.Subcommands.Add(NavigationPoliciesDeleteCommandApiCommand.Create());
                          command.Subcommands.Add(NavigationPoliciesGetCommandApiCommand.Create());
+                         command.Subcommands.Add(NavigationPoliciesGetVersionCommandApiCommand.Create());
                          command.Subcommands.Add(NavigationPoliciesListCommandApiCommand.Create());
                          command.Subcommands.Add(NavigationPoliciesUpdateCommandApiCommand.Create());
                          command.Subcommands.Add(ProjectsGetCommandApiCommand.Create());

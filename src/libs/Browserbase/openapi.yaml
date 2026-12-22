@@ -1214,6 +1214,26 @@ paths:
               schema:
                 type: string
                 format: binary
+        "400":
+          content:
+            application/json:
+              schema:
+                properties:
+                  statusCode:
+                    description: HTTP status code
+                    type: integer
+                  error:
+                    description: HTTP error name
+                    type: string
+                  message:
+                    description: Human-readable error message
+                    type: string
+                required:
+                  - statusCode
+                  - error
+                  - message
+                type: object
+          description: Invalid Download ID, or your own S3 bucket refused the read.
     delete:
       operationId: Downloads_delete
       summary: Delete a Download
@@ -2386,7 +2406,7 @@ paths:
                             - mobile
                             - tablet
                         size:
-                          description: Size of the browser. Larger sizes provide more resources to improve performance for intensive tasks. Defaults to `regular`.
+                          description: Size of the browser. Larger sizes provide more resources to improve performance for intensive tasks. Defaults to `regular`. Browserbase records `large` and `xlarge` sessions as a single video of all tabs; see [Large and xlarge sessions](https://docs.browserbase.com/platform/browser/observability/session-replay#large-and-xlarge-sessions).
                           type: string
                           default: regular
                           enum:
@@ -3684,6 +3704,41 @@ paths:
             curl --request DELETE \
               https://api.browserbase.com/v1/navigation-policies/<policy-id> \
               --header "X-BB-API-Key: $BROWSERBASE_API_KEY"
+  /v1/navigation-policies/{id}/versions/{version}:
+    get:
+      description: Retrieve a navigation policy as one of its versions left it. Use the `riskPolicy` of a session to see the rules that session ran under, even after you update or delete the policy. `updatedAt` is the time you made the change that created that version. Version 1 is the policy when you created it, or as it stood when versions began for older policies.
+      operationId: NavigationPolicies_getVersion
+      parameters:
+        - description: The navigation policy ID.
+          in: path
+          name: id
+          required: true
+          schema:
+            format: uuid
+            type: string
+        - description: The version to read, as a session's `riskPolicy.version`.
+          in: path
+          name: version
+          required: true
+          schema:
+            maximum: 2147483647
+            minimum: 1
+            type: integer
+      responses:
+        "200":
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/NavigationPolicy"
+          description: The navigation policy at that version.
+      summary: Get a Navigation Policy Version
+      x-codeSamples:
+        - label: cURL
+          lang: bash
+          source: |-
+            curl --request GET \
+              https://api.browserbase.com/v1/navigation-policies/<policy-id>/versions/<version> \
+              --header "X-BB-API-Key: $BROWSERBASE_API_KEY"
   /v1/projects:
     get:
       operationId: Projects_list
@@ -4426,7 +4481,7 @@ paths:
                         - mobile
                         - tablet
                     size:
-                      description: Size of the browser. Larger sizes provide more resources to improve performance for intensive tasks. Defaults to `regular`.
+                      description: Size of the browser. Larger sizes provide more resources to improve performance for intensive tasks. Defaults to `regular`. Browserbase records `large` and `xlarge` sessions as a single video of all tabs; see [Large and xlarge sessions](https://docs.browserbase.com/platform/browser/observability/session-replay#large-and-xlarge-sessions).
                       type: string
                       default: regular
                       enum:
@@ -5330,6 +5385,7 @@ paths:
                       - functions.invocations.running
                       - functions.invocations.completed
                       - functions.invocations.failed
+                      - sessions.navigations.allowed
                       - sessions.navigations.blocked
                   minItems: 1
                   uniqueItems: true
@@ -5561,6 +5617,7 @@ paths:
                       - functions.invocations.running
                       - functions.invocations.completed
                       - functions.invocations.failed
+                      - sessions.navigations.allowed
                       - sessions.navigations.blocked
                   minItems: 1
                   uniqueItems: true
@@ -6729,6 +6786,10 @@ components:
         updatedAt:
           type: string
           format: date-time
+        version:
+          description: "Counts the policy's contents: one more each time you update it. Version 1 is the policy when you created it, or as it stood when versions began for older policies. A session records the version it ran under, which you can read back with Get a Navigation Policy Version."
+          minimum: 1
+          type: integer
       required:
         - id
         - projectId
@@ -6933,6 +6994,21 @@ components:
           type: object
           additionalProperties: true
           properties: {}
+        riskPolicy:
+          description: The navigation policy the Session ran under. Absent when the Session ran without a navigation policy.
+          properties:
+            id:
+              description: "The navigation policy's ID: the `browserSettings.riskPolicyId` you sent, or your project's default if you sent none."
+              format: uuid
+              type: string
+            version:
+              description: The version of the policy the Session ran under. A policy starts at version 1 and each update makes the next one. A Session that recorded no version reports 1.
+              minimum: 1
+              type: integer
+          required:
+            - id
+            - version
+          type: object
       required:
         - id
         - createdAt
@@ -7081,6 +7157,7 @@ components:
               - functions.invocations.running
               - functions.invocations.completed
               - functions.invocations.failed
+              - sessions.navigations.allowed
               - sessions.navigations.blocked
           uniqueItems: true
         createdAt:
